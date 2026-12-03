@@ -1,0 +1,20 @@
+critical_role,incumbent_id,successor_id,readiness_level,bench_strength,incumbent_flight_risk,development_action,succession_readiness_score,review_cycle
+Chief Executive Officer,EMP0257,EMP0721,3-5 Years,1,0.36,Board exposure and shadowing,10,Q4 2026
+Chief Financial Officer,EMP0232,,No Successor,0,0.51,,0,Q4 2026
+Chief Human Resources Officer,EMP0897,EMP0476,Ready Now,2,0.29,External leadership programme,10,Q4 2026
+Chief Human Resources Officer,EMP0897,EMP0265,Ready Now,2,0.29,International assignment,10,Q4 2026
+Chief Technology Officer,EMP0875,EMP0494,1-2 Years,1,0.46,Stretch assignment in adjacent function,10,Q4 2026
+Chief Operating Officer,EMP0012,EMP0022,3-5 Years,1,0.43,Stretch assignment in adjacent function,10,Q4 2026
+Head of Engineering,EMP0711,,No Successor,0,0.42,,0,Q4 2026
+Head of Data & Analytics,EMP0118,EMP0228,3-5 Years,1,0.42,Stretch assignment in adjacent function,10,Q4 2026
+VP Sales APAC,EMP0404,EMP0098,Ready Now,3,0.38,Stretch assignment in adjacent function,10,Q4 2026
+VP Sales APAC,EMP0404,EMP0677,1-2 Years,3,0.38,MBA or executive education,10,Q4 2026
+VP Sales APAC,EMP0404,EMP0021,Ready Now,3,0.38,Mentoring by incumbent,10,Q4 2026
+VP Marketing,EMP0692,EMP0959,Ready Now,3,0.49,MBA or executive education,10,Q4 2026
+VP Marketing,EMP0692,EMP0176,1-2 Years,3,0.49,Executive coaching programme,10,Q4 2026
+VP Marketing,EMP0692,EMP0036,Ready Now,3,0.49,MBA or executive education,10,Q4 2026
+Head of Operations,EMP0461,EMP0962,Ready Now,3,0.56,MBA or executive education,10,Q4 2026
+Head of Operations,EMP0461,EMP0529,1-2 Years,3,0.56,Mentoring by incumbent,10,Q4 2026
+Head of Operations,EMP0461,EMP0139,1-2 Years,3,0.56,International assignment,10,Q4 2026
+Head of Legal & Compliance,EMP0360,EMP0434,3-5 Years,1,0.44,MBA or executive education,10,Q4 2026
+Head of Business Development,EMP0990,,No Successor,0,0.51,,0,Q4 2026

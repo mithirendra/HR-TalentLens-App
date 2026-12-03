@@ -1,0 +1,309 @@
+employee_id,department,grade,hipo_status,box_label,performance_criteria,potential_criteria,tenure_criteria,development_velocity,hipo_score,acceleration_programme,readiness_stage,flight_risk,previously_placed,review_cycle
+EMP0005,Technology,G4,Active,Star,3,5,1,3,3.4,Leadership Track,Ready Now,0.69,True,Q4 2026
+EMP0007,Operations,G4,Active,Invest,2,5,2,1,2.9,Executive Mentoring,Ready Now,0.75,False,Q4 2026
+EMP0008,People & Culture,G3,Active,Star,3,5,1,4,3.6,Cross Functional Rotation,In Development,0.66,False,Q4 2026
+EMP0010,People & Culture,G5,Active,HiPo,4,5,5,3,4.3,Executive Mentoring,In Development,0.48,True,Q4 2026
+EMP0015,People & Culture,G5,Active,HiPo,4,5,2,1,3.5,Board Exposure,Ready Now,0.53,False,Q4 2026
+EMP0016,Sales,G3,Active,Invest,2,4,3,3,3.1,External Leadership Programme,Ready Now,0.46,True,Q4 2026
+EMP0021,Technology,G5,Active,Star,3,5,2,2,3.3,Cross Functional Rotation,Identified,0.51,False,Q4 2026
+EMP0022,People & Culture,G3,Active,HiPo,5,4,5,2,4.0,Board Exposure,Ready Now,0.43,False,Q4 2026
+EMP0024,Operations,G3,Active,HiPo,4,4,4,5,4.2,Executive Mentoring,Identified,0.31,True,Q4 2026
+EMP0025,People & Culture,G5,Active,Invest,2,4,1,3,2.8,Board Exposure,Nearly Ready,0.65,False,Q4 2026
+EMP0028,Marketing,G5,Active,Invest,2,4,4,3,3.2,Leadership Track,Identified,0.5,False,Q4 2026
+EMP0029,Marketing,G4,Active,Star,3,4,4,3,3.5,Leadership Track,Ready Now,0.46,False,Q4 2026
+EMP0030,Marketing,G3,Active,Invest,2,5,4,3,3.6,Executive Mentoring,Identified,0.55,True,Q4 2026
+EMP0032,Finance,G5,Active,Invest,2,4,4,1,2.8,Leadership Track,Identified,0.58,True,Q4 2026
+EMP0036,Operations,G5,Active,Invest,2,4,3,2,2.9,Board Exposure,In Development,0.57,False,Q4 2026
+EMP0058,Finance,G4,Active,HiPo,4,4,4,1,3.4,Stretch Assignment,Nearly Ready,0.48,False,Q4 2026
+EMP0060,Marketing,G5,Active,Star,3,5,2,2,3.3,Leadership Track,In Development,0.65,False,Q4 2026
+EMP0062,People & Culture,G5,Active,Star,3,4,2,4,3.4,Stretch Assignment,Nearly Ready,0.5,False,Q4 2026
+EMP0064,Marketing,G5,Active,Star,3,4,3,5,3.8,Leadership Track,Nearly Ready,0.51,False,Q4 2026
+EMP0065,Technology,G4,Active,Invest,2,4,1,4,3.0,External Leadership Programme,Nearly Ready,0.73,True,Q4 2026
+EMP0066,Operations,G4,Active,Star,3,4,1,3,3.0,Executive Mentoring,Identified,0.61,False,Q4 2026
+EMP0070,Marketing,G4,Active,Star,3,4,2,1,2.8,Cross Functional Rotation,Nearly Ready,0.45,False,Q4 2026
+EMP0073,Operations,G3,Active,Invest,2,4,4,5,3.6,Cross Functional Rotation,Identified,0.58,True,Q4 2026
+EMP0075,Operations,G3,Active,HiPo,5,4,2,3,3.8,Leadership Track,Identified,0.4,True,Q4 2026
+EMP0077,People & Culture,G4,Active,Invest,2,5,3,5,3.8,Stretch Assignment,In Development,0.62,False,Q4 2026
+EMP0080,Sales,G4,Active,Star,3,5,2,5,3.9,Stretch Assignment,In Development,0.57,True,Q4 2026
+EMP0081,Finance,G3,Active,Star,3,4,5,1,3.2,Executive Mentoring,Ready Now,0.39,False,Q4 2026
+EMP0084,People & Culture,G5,Active,Star,3,5,4,1,3.5,Stretch Assignment,Ready Now,0.47,False,Q4 2026
+EMP0087,Operations,G4,Active,Invest,2,5,1,1,2.7,Leadership Track,Nearly Ready,0.74,False,Q4 2026
+EMP0091,Sales,G4,Active,Star,3,5,2,3,3.5,Leadership Track,Ready Now,0.58,False,Q4 2026
+EMP0098,Technology,G4,Active,Star,3,5,5,3,4.0,Stretch Assignment,Ready Now,0.52,False,Q4 2026
+EMP0103,Technology,G4,Active,Star,3,4,1,4,3.2,Stretch Assignment,Identified,0.73,False,Q4 2026
+EMP0105,Operations,G3,Active,HiPo,4,5,5,5,4.7,Cross Functional Rotation,Ready Now,0.41,False,Q4 2026
+EMP0106,People & Culture,G3,Active,Star,3,5,3,5,4.1,Cross Functional Rotation,Nearly Ready,0.61,True,Q4 2026
+EMP0109,Technology,G3,Active,Star,3,4,5,3,3.6,Leadership Track,Nearly Ready,0.44,False,Q4 2026
+EMP0111,Marketing,G5,Active,Star,3,4,3,1,3.0,External Leadership Programme,Ready Now,0.53,True,Q4 2026
+EMP0112,Operations,G4,Active,Star,3,4,1,2,2.8,Executive Mentoring,Ready Now,0.56,True,Q4 2026
+EMP0118,Finance,G5,Active,HiPo,4,4,3,3,3.6,Board Exposure,Identified,0.42,False,Q4 2026
+EMP0123,Technology,G5,Active,Star,3,4,4,3,3.5,External Leadership Programme,Ready Now,0.42,False,Q4 2026
+EMP0132,Sales,G3,Active,Star,3,4,3,3,3.4,Executive Mentoring,Nearly Ready,0.42,False,Q4 2026
+EMP0134,Finance,G4,Active,Star,3,4,2,4,3.4,Executive Mentoring,Ready Now,0.52,False,Q4 2026
+EMP0136,Sales,G5,Active,Invest,2,4,1,4,3.0,Cross Functional Rotation,In Development,0.72,False,Q4 2026
+EMP0137,Sales,G5,Active,Invest,2,5,5,5,4.1,External Leadership Programme,Identified,0.64,False,Q4 2026
+EMP0139,Sales,G3,Active,Star,3,5,1,3,3.4,External Leadership Programme,Ready Now,0.6,True,Q4 2026
+EMP0140,Operations,G5,Active,Invest,2,4,2,1,2.5,Leadership Track,Ready Now,0.69,False,Q4 2026
+EMP0143,Marketing,G5,Active,Star,3,4,2,5,3.6,Stretch Assignment,In Development,0.66,False,Q4 2026
+EMP0145,Technology,G4,Active,Invest,2,4,4,5,3.6,Stretch Assignment,Nearly Ready,0.51,False,Q4 2026
+EMP0150,Operations,G5,Active,Star,3,5,3,2,3.5,Cross Functional Rotation,In Development,0.56,False,Q4 2026
+EMP0154,People & Culture,G5,Active,HiPo,4,4,2,4,3.7,Cross Functional Rotation,In Development,0.49,False,Q4 2026
+EMP0160,Technology,G4,Active,Star,3,4,1,2,2.8,Leadership Track,Identified,0.75,False,Q4 2026
+EMP0170,Operations,G4,Active,Invest,2,4,2,4,3.1,Cross Functional Rotation,In Development,0.56,False,Q4 2026
+EMP0173,People & Culture,G3,Active,HiPo,4,5,5,3,4.3,Stretch Assignment,Nearly Ready,0.36,False,Q4 2026
+EMP0175,People & Culture,G4,Active,Star,3,4,3,2,3.1,Executive Mentoring,Ready Now,0.59,False,Q4 2026
+EMP0176,Marketing,G3,Active,Star,3,4,1,4,3.2,Leadership Track,Ready Now,0.71,False,Q4 2026
+EMP0178,Operations,G5,Active,Star,3,4,3,3,3.4,Leadership Track,Ready Now,0.54,True,Q4 2026
+EMP0181,Finance,G4,Active,Invest,2,4,4,4,3.4,Stretch Assignment,Identified,0.43,False,Q4 2026
+EMP0182,Finance,G5,Active,HiPo,4,5,2,3,3.9,External Leadership Programme,Ready Now,0.56,False,Q4 2026
+EMP0185,Technology,G4,Active,Star,3,4,1,4,3.2,External Leadership Programme,Ready Now,0.6,False,Q4 2026
+EMP0186,Operations,G5,Active,HiPo,4,4,4,2,3.6,Executive Mentoring,Ready Now,0.48,True,Q4 2026
+EMP0189,Marketing,G3,Active,HiPo,5,5,2,3,4.2,Board Exposure,Ready Now,0.36,False,Q4 2026
+EMP0192,Operations,G4,Active,Star,3,4,1,2,2.8,External Leadership Programme,Ready Now,0.69,False,Q4 2026
+EMP0193,Finance,G5,Active,HiPo,4,5,3,2,3.8,Stretch Assignment,In Development,0.45,True,Q4 2026
+EMP0199,Marketing,G4,Active,HiPo,4,4,1,5,3.7,Board Exposure,In Development,0.62,False,Q4 2026
+EMP0201,Operations,G5,Active,Star,3,5,2,3,3.5,Leadership Track,Identified,0.56,False,Q4 2026
+EMP0202,Technology,G4,Active,Invest,2,4,1,1,2.4,Stretch Assignment,Nearly Ready,0.74,False,Q4 2026
+EMP0211,Sales,G3,Active,HiPo,4,5,5,3,4.3,External Leadership Programme,In Development,0.36,False,Q4 2026
+EMP0212,Operations,G3,Active,Star,3,5,2,1,3.1,Executive Mentoring,Nearly Ready,0.6,True,Q4 2026
+EMP0214,Sales,G3,Active,HiPo,4,4,2,5,3.9,Executive Mentoring,Identified,0.4,False,Q4 2026
+EMP0215,Finance,G3,Active,Invest,2,5,5,3,3.7,Stretch Assignment,Ready Now,0.47,True,Q4 2026
+EMP0219,Sales,G5,Active,HiPo,4,4,5,5,4.3,Board Exposure,In Development,0.34,True,Q4 2026
+EMP0223,Marketing,G5,Active,Invest,2,4,4,3,3.2,Board Exposure,Identified,0.49,False,Q4 2026
+EMP0224,Sales,G4,Active,Star,3,4,4,2,3.3,Cross Functional Rotation,In Development,0.53,False,Q4 2026
+EMP0225,Operations,G5,Active,Star,3,4,4,2,3.3,External Leadership Programme,Nearly Ready,0.46,False,Q4 2026
+EMP0226,Finance,G4,Active,Invest,2,4,2,5,3.3,Stretch Assignment,Nearly Ready,0.62,False,Q4 2026
+EMP0228,Finance,G4,Active,Star,3,4,5,2,3.4,Leadership Track,Identified,0.52,False,Q4 2026
+EMP0236,Operations,G4,Active,Star,3,5,1,3,3.4,Executive Mentoring,Identified,0.59,False,Q4 2026
+EMP0239,Technology,G5,Active,Invest,2,4,4,2,3.0,Cross Functional Rotation,In Development,0.42,False,Q4 2026
+EMP0242,Operations,G4,Active,Star,3,4,1,4,3.2,External Leadership Programme,Identified,0.56,True,Q4 2026
+EMP0246,Finance,G3,Active,Star,3,4,2,3,3.2,Leadership Track,Identified,0.54,True,Q4 2026
+EMP0247,Operations,G5,Active,HiPo,4,4,5,4,4.1,Leadership Track,Ready Now,0.37,False,Q4 2026
+EMP0250,Marketing,G4,Active,Star,3,5,2,3,3.5,External Leadership Programme,Nearly Ready,0.51,True,Q4 2026
+EMP0253,People & Culture,G5,Active,Star,3,5,2,3,3.5,Leadership Track,In Development,0.63,True,Q4 2026
+EMP0256,Sales,G4,Active,HiPo,4,4,3,3,3.6,Board Exposure,Identified,0.56,False,Q4 2026
+EMP0261,Finance,G3,Active,Invest,2,4,3,1,2.7,Board Exposure,Ready Now,0.56,False,Q4 2026
+EMP0265,Marketing,G4,Active,HiPo,4,5,2,4,4.0,Cross Functional Rotation,In Development,0.54,True,Q4 2026
+EMP0267,Operations,G3,Active,Star,3,4,2,2,3.0,External Leadership Programme,Nearly Ready,0.45,False,Q4 2026
+EMP0271,Sales,G4,Active,Star,3,4,2,3,3.2,Cross Functional Rotation,Nearly Ready,0.55,False,Q4 2026
+EMP0273,Operations,G3,Active,Invest,2,5,4,3,3.6,Cross Functional Rotation,Nearly Ready,0.45,False,Q4 2026
+EMP0277,Technology,G4,Active,Invest,2,5,1,1,2.7,Board Exposure,Ready Now,0.63,False,Q4 2026
+EMP0282,Finance,G4,Active,Star,3,4,5,3,3.6,Executive Mentoring,Ready Now,0.36,True,Q4 2026
+EMP0287,Marketing,G4,Active,Star,3,4,2,3,3.2,Executive Mentoring,Nearly Ready,0.54,True,Q4 2026
+EMP0294,Finance,G4,Active,HiPo,4,5,1,3,3.7,Leadership Track,Ready Now,0.63,False,Q4 2026
+EMP0296,Marketing,G5,Active,HiPo,4,4,4,3,3.8,Executive Mentoring,Nearly Ready,0.39,True,Q4 2026
+EMP0298,People & Culture,G3,Active,Star,3,5,4,3,3.9,Leadership Track,In Development,0.51,True,Q4 2026
+EMP0299,Sales,G5,Active,HiPo,4,4,5,4,4.1,Board Exposure,Nearly Ready,0.48,False,Q4 2026
+EMP0304,Operations,G5,Active,Star,3,4,1,5,3.4,Stretch Assignment,In Development,0.64,True,Q4 2026
+EMP0307,Finance,G4,Active,Star,3,4,4,5,3.9,Stretch Assignment,Ready Now,0.51,False,Q4 2026
+EMP0309,Technology,G3,Active,HiPo,4,4,1,3,3.3,Cross Functional Rotation,In Development,0.47,False,Q4 2026
+EMP0310,Operations,G5,Active,Star,3,5,3,5,4.1,Executive Mentoring,In Development,0.44,False,Q4 2026
+EMP0311,Marketing,G5,Active,HiPo,4,4,2,1,3.1,External Leadership Programme,Nearly Ready,0.52,False,Q4 2026
+EMP0312,Operations,G3,Active,Invest,2,5,4,1,3.2,Stretch Assignment,In Development,0.46,False,Q4 2026
+EMP0313,Finance,G4,Active,HiPo,4,4,3,1,3.2,External Leadership Programme,In Development,0.35,False,Q4 2026
+EMP0320,Marketing,G4,Active,HiPo,5,4,2,3,3.8,Board Exposure,Identified,0.38,False,Q4 2026
+EMP0328,Finance,G5,Active,Star,3,4,3,3,3.4,Board Exposure,Identified,0.51,False,Q4 2026
+EMP0332,Marketing,G3,Active,Invest,2,5,3,3,3.4,Executive Mentoring,In Development,0.6,False,Q4 2026
+EMP0333,Marketing,G3,Active,HiPo,4,4,3,2,3.4,External Leadership Programme,In Development,0.42,False,Q4 2026
+EMP0342,Sales,G5,Active,HiPo,4,4,2,3,3.5,Cross Functional Rotation,In Development,0.58,True,Q4 2026
+EMP0343,People & Culture,G4,Active,Star,3,5,1,3,3.4,External Leadership Programme,Nearly Ready,0.62,True,Q4 2026
+EMP0344,Operations,G5,Active,HiPo,4,4,1,2,3.1,Cross Functional Rotation,Nearly Ready,0.61,False,Q4 2026
+EMP0345,Operations,G4,Active,Invest,2,5,2,1,2.9,Board Exposure,Ready Now,0.75,False,Q4 2026
+EMP0354,Sales,G3,Active,Invest,2,5,4,3,3.6,Stretch Assignment,In Development,0.55,False,Q4 2026
+EMP0355,Sales,G4,Active,Star,3,4,1,2,2.8,External Leadership Programme,Identified,0.69,False,Q4 2026
+EMP0360,Finance,G3,Active,HiPo,4,4,3,5,4.0,Board Exposure,Ready Now,0.44,True,Q4 2026
+EMP0367,Marketing,G3,Active,Star,3,4,2,3,3.2,Board Exposure,In Development,0.51,False,Q4 2026
+EMP0370,Finance,G5,Active,Star,3,4,5,3,3.6,Stretch Assignment,Identified,0.37,True,Q4 2026
+EMP0372,Marketing,G4,Active,Star,3,4,1,4,3.2,Cross Functional Rotation,Identified,0.57,False,Q4 2026
+EMP0373,Technology,G3,Active,Invest,2,4,3,1,2.7,Board Exposure,Nearly Ready,0.61,False,Q4 2026
+EMP0376,People & Culture,G4,Active,HiPo,4,4,5,1,3.5,Board Exposure,In Development,0.47,False,Q4 2026
+EMP0378,Technology,G3,Active,Star,3,4,2,4,3.4,External Leadership Programme,In Development,0.64,False,Q4 2026
+EMP0379,Sales,G5,Active,HiPo,4,4,1,1,2.9,Board Exposure,Identified,0.6,False,Q4 2026
+EMP0380,Operations,G5,Active,Star,3,5,5,4,4.2,Cross Functional Rotation,Identified,0.51,False,Q4 2026
+EMP0382,Finance,G3,Active,HiPo,4,5,1,5,4.1,Leadership Track,Nearly Ready,0.55,False,Q4 2026
+EMP0383,People & Culture,G5,Active,Invest,2,5,3,4,3.6,Stretch Assignment,Nearly Ready,0.53,True,Q4 2026
+EMP0391,Technology,G4,Active,Star,3,4,2,4,3.4,External Leadership Programme,Identified,0.59,False,Q4 2026
+EMP0398,Sales,G3,Active,Invest,2,5,2,3,3.2,External Leadership Programme,Ready Now,0.64,False,Q4 2026
+EMP0399,Finance,G4,Active,Star,3,5,2,3,3.5,Executive Mentoring,Nearly Ready,0.51,False,Q4 2026
+EMP0400,Technology,G5,Active,Star,3,4,3,5,3.8,Cross Functional Rotation,Identified,0.46,False,Q4 2026
+EMP0401,Technology,G5,Active,Invest,2,4,3,4,3.2,Cross Functional Rotation,Nearly Ready,0.58,False,Q4 2026
+EMP0406,Marketing,G3,Active,Invest,2,4,5,2,3.1,Stretch Assignment,In Development,0.47,False,Q4 2026
+EMP0407,Operations,G4,Active,Star,3,4,4,3,3.5,Leadership Track,Identified,0.45,False,Q4 2026
+EMP0412,Technology,G3,Active,Star,3,5,1,4,3.6,Stretch Assignment,Nearly Ready,0.77,False,Q4 2026
+EMP0414,Finance,G4,Active,Star,3,4,3,1,3.0,Executive Mentoring,Ready Now,0.39,False,Q4 2026
+EMP0416,Finance,G4,Active,HiPo,4,5,1,3,3.7,Leadership Track,In Development,0.63,True,Q4 2026
+EMP0418,People & Culture,G5,Active,HiPo,4,5,1,4,3.9,Executive Mentoring,In Development,0.55,True,Q4 2026
+EMP0419,Finance,G3,Active,HiPo,4,5,5,2,4.1,Board Exposure,In Development,0.45,True,Q4 2026
+EMP0421,Marketing,G4,Active,Invest,2,4,2,3,2.9,External Leadership Programme,Ready Now,0.55,True,Q4 2026
+EMP0425,Technology,G5,Active,HiPo,4,4,1,3,3.3,Executive Mentoring,In Development,0.53,False,Q4 2026
+EMP0429,People & Culture,G5,Active,HiPo,5,4,3,3,3.9,Stretch Assignment,Nearly Ready,0.48,False,Q4 2026
+EMP0430,Finance,G5,Active,HiPo,4,4,1,3,3.3,Stretch Assignment,Identified,0.63,False,Q4 2026
+EMP0431,Sales,G5,Active,Star,3,4,1,1,2.6,External Leadership Programme,Nearly Ready,0.62,True,Q4 2026
+EMP0434,Marketing,G5,Active,Invest,2,5,1,5,3.5,External Leadership Programme,Identified,0.65,False,Q4 2026
+EMP0435,Marketing,G4,Active,Star,3,4,3,1,3.0,Board Exposure,Ready Now,0.46,False,Q4 2026
+EMP0445,People & Culture,G5,Active,HiPo,5,4,5,1,3.9,External Leadership Programme,Ready Now,0.31,False,Q4 2026
+EMP0447,Sales,G4,Active,HiPo,4,4,5,4,4.1,External Leadership Programme,Nearly Ready,0.34,False,Q4 2026
+EMP0449,Sales,G3,Active,Invest,2,5,2,1,2.9,Cross Functional Rotation,In Development,0.73,True,Q4 2026
+EMP0450,Operations,G5,Active,HiPo,4,5,3,2,3.8,Executive Mentoring,In Development,0.43,False,Q4 2026
+EMP0451,Sales,G4,Active,Invest,2,4,1,2,2.5,External Leadership Programme,Ready Now,0.78,True,Q4 2026
+EMP0452,Finance,G4,Active,Invest,2,4,1,3,2.8,Board Exposure,Nearly Ready,0.78,False,Q4 2026
+EMP0453,Technology,G3,Active,Invest,2,5,4,1,3.2,Cross Functional Rotation,In Development,0.64,False,Q4 2026
+EMP0454,Operations,G3,Active,Invest,2,4,3,5,3.5,External Leadership Programme,Nearly Ready,0.56,False,Q4 2026
+EMP0456,Marketing,G4,Active,HiPo,4,5,4,3,4.2,Stretch Assignment,Identified,0.5,False,Q4 2026
+EMP0459,Sales,G4,Active,Star,3,5,2,5,3.9,Cross Functional Rotation,Identified,0.55,False,Q4 2026
+EMP0461,Marketing,G4,Active,Invest,2,4,4,3,3.2,Board Exposure,In Development,0.56,False,Q4 2026
+EMP0472,People & Culture,G4,Active,Invest,2,4,1,3,2.8,Stretch Assignment,Identified,0.71,False,Q4 2026
+EMP0476,Operations,G5,Active,Star,3,4,1,4,3.2,Executive Mentoring,Ready Now,0.6,False,Q4 2026
+EMP0483,Marketing,G4,Active,Star,3,5,4,5,4.2,Leadership Track,Nearly Ready,0.58,False,Q4 2026
+EMP0485,Marketing,G3,Active,HiPo,4,4,4,5,4.2,Leadership Track,In Development,0.46,False,Q4 2026
+EMP0493,Technology,G5,Active,Star,3,5,1,3,3.4,Cross Functional Rotation,Nearly Ready,0.67,False,Q4 2026
+EMP0494,Marketing,G4,Active,HiPo,4,5,3,1,3.6,Board Exposure,Nearly Ready,0.38,False,Q4 2026
+EMP0497,Finance,G5,Active,Invest,2,4,3,3,3.1,Board Exposure,In Development,0.46,False,Q4 2026
+EMP0499,People & Culture,G5,Active,Star,3,5,1,3,3.4,Stretch Assignment,In Development,0.61,False,Q4 2026
+EMP0500,Finance,G4,Active,Star,3,4,4,3,3.5,External Leadership Programme,In Development,0.41,False,Q4 2026
+EMP0502,People & Culture,G5,Active,Star,3,4,3,5,3.8,Executive Mentoring,Ready Now,0.51,False,Q4 2026
+EMP0503,People & Culture,G4,Active,HiPo,4,4,1,4,3.5,Cross Functional Rotation,Ready Now,0.49,False,Q4 2026
+EMP0507,Operations,G4,Active,HiPo,4,4,1,1,2.9,Stretch Assignment,Ready Now,0.51,True,Q4 2026
+EMP0511,Technology,G3,Active,Star,3,4,3,2,3.1,Executive Mentoring,In Development,0.54,False,Q4 2026
+EMP0514,Finance,G5,Active,Invest,2,4,1,5,3.1,Stretch Assignment,Nearly Ready,0.69,False,Q4 2026
+EMP0523,People & Culture,G3,Active,Star,3,4,2,3,3.2,Cross Functional Rotation,Ready Now,0.6,False,Q4 2026
+EMP0524,Technology,G4,Active,Invest,2,5,1,1,2.7,Cross Functional Rotation,Ready Now,0.79,False,Q4 2026
+EMP0527,Technology,G4,Active,Star,3,4,2,3,3.2,Stretch Assignment,Identified,0.56,False,Q4 2026
+EMP0529,Marketing,G4,Active,HiPo,4,4,1,1,2.9,Cross Functional Rotation,In Development,0.52,True,Q4 2026
+EMP0532,Operations,G4,Active,Star,3,5,2,1,3.1,Cross Functional Rotation,In Development,0.54,False,Q4 2026
+EMP0538,Operations,G4,Active,Star,3,4,1,5,3.4,Board Exposure,Nearly Ready,0.7,True,Q4 2026
+EMP0540,Finance,G4,Active,Invest,2,4,1,3,2.8,Board Exposure,Ready Now,0.83,True,Q4 2026
+EMP0543,Marketing,G4,Active,Invest,2,5,1,3,3.1,Cross Functional Rotation,Identified,0.69,True,Q4 2026
+EMP0544,People & Culture,G5,Active,Invest,2,5,3,1,3.0,Board Exposure,Nearly Ready,0.47,True,Q4 2026
+EMP0545,Finance,G4,Active,Invest,2,4,1,4,3.0,Board Exposure,In Development,0.79,False,Q4 2026
+EMP0556,Operations,G3,Active,Star,3,5,3,4,3.9,Stretch Assignment,Ready Now,0.52,False,Q4 2026
+EMP0557,Technology,G5,Active,Star,3,4,4,5,3.9,Cross Functional Rotation,Ready Now,0.51,False,Q4 2026
+EMP0564,Sales,G5,Active,Invest,2,5,3,2,3.2,Cross Functional Rotation,Identified,0.61,False,Q4 2026
+EMP0567,Technology,G5,Active,HiPo,4,5,1,4,3.9,Executive Mentoring,Nearly Ready,0.7,False,Q4 2026
+EMP0568,Finance,G3,Active,HiPo,4,5,2,4,4.0,Board Exposure,In Development,0.47,False,Q4 2026
+EMP0570,Marketing,G5,Active,Invest,2,4,3,3,3.1,Leadership Track,Identified,0.55,False,Q4 2026
+EMP0575,Marketing,G4,Active,HiPo,4,4,4,5,4.2,Executive Mentoring,Nearly Ready,0.35,False,Q4 2026
+EMP0577,Operations,G4,Active,Invest,2,5,3,3,3.4,Cross Functional Rotation,Ready Now,0.56,False,Q4 2026
+EMP0580,Finance,G4,Active,Star,3,4,2,3,3.2,Leadership Track,Ready Now,0.53,False,Q4 2026
+EMP0582,Finance,G5,Active,Invest,2,5,1,3,3.1,Cross Functional Rotation,Identified,0.83,False,Q4 2026
+EMP0587,Finance,G5,Active,Star,3,5,2,4,3.8,Stretch Assignment,Identified,0.71,True,Q4 2026
+EMP0590,Marketing,G4,Active,Star,3,4,4,1,3.1,Stretch Assignment,Nearly Ready,0.44,False,Q4 2026
+EMP0593,Marketing,G5,Active,HiPo,4,4,1,4,3.5,External Leadership Programme,Ready Now,0.52,False,Q4 2026
+EMP0594,Operations,G4,Active,Star,3,4,2,1,2.8,Executive Mentoring,In Development,0.53,True,Q4 2026
+EMP0603,Finance,G3,Active,HiPo,5,5,1,1,3.6,External Leadership Programme,Identified,0.6,False,Q4 2026
+EMP0605,Marketing,G4,Active,Star,3,4,1,3,3.0,External Leadership Programme,Identified,0.56,True,Q4 2026
+EMP0607,Finance,G3,Active,Invest,2,4,5,4,3.5,External Leadership Programme,Ready Now,0.57,False,Q4 2026
+EMP0615,Marketing,G4,Active,HiPo,5,4,4,3,4.1,Stretch Assignment,In Development,0.38,False,Q4 2026
+EMP0619,People & Culture,G4,Active,Star,3,4,3,5,3.8,Executive Mentoring,Nearly Ready,0.53,True,Q4 2026
+EMP0629,Technology,G3,Active,Invest,2,5,5,5,4.1,Cross Functional Rotation,Identified,0.58,False,Q4 2026
+EMP0635,Sales,G4,Active,Star,3,5,3,3,3.7,Executive Mentoring,In Development,0.39,False,Q4 2026
+EMP0639,Operations,G3,Active,HiPo,5,4,3,5,4.3,Cross Functional Rotation,In Development,0.3,False,Q4 2026
+EMP0641,Finance,G3,Active,HiPo,4,5,3,4,4.2,Executive Mentoring,Identified,0.43,True,Q4 2026
+EMP0645,Marketing,G4,Active,Star,3,5,1,1,3.0,Executive Mentoring,In Development,0.75,False,Q4 2026
+EMP0651,Marketing,G5,Active,Star,3,4,2,3,3.2,Executive Mentoring,In Development,0.55,False,Q4 2026
+EMP0656,Marketing,G3,Active,Star,3,4,2,2,3.0,Executive Mentoring,Nearly Ready,0.54,False,Q4 2026
+EMP0661,Technology,G4,Active,Star,3,5,5,1,3.6,Stretch Assignment,Nearly Ready,0.56,False,Q4 2026
+EMP0663,Marketing,G4,Active,Star,3,5,2,1,3.1,Executive Mentoring,Nearly Ready,0.62,True,Q4 2026
+EMP0666,Marketing,G5,Active,HiPo,4,5,2,1,3.5,Stretch Assignment,Identified,0.58,True,Q4 2026
+EMP0669,People & Culture,G4,Active,Invest,2,5,1,2,2.9,Executive Mentoring,Identified,0.64,False,Q4 2026
+EMP0671,Sales,G4,Active,HiPo,4,4,3,2,3.4,Executive Mentoring,Nearly Ready,0.51,True,Q4 2026
+EMP0673,Finance,G3,Active,Star,3,4,3,4,3.5,External Leadership Programme,Identified,0.52,False,Q4 2026
+EMP0675,People & Culture,G3,Active,HiPo,4,4,1,3,3.3,Stretch Assignment,In Development,0.51,False,Q4 2026
+EMP0676,Technology,G4,Active,Star,3,4,5,2,3.4,External Leadership Programme,Identified,0.51,False,Q4 2026
+EMP0677,Finance,G3,Active,HiPo,4,4,1,3,3.3,Board Exposure,Nearly Ready,0.53,False,Q4 2026
+EMP0679,Marketing,G4,Active,Invest,2,4,1,2,2.5,Stretch Assignment,Identified,0.58,True,Q4 2026
+EMP0688,Finance,G5,Active,HiPo,4,4,3,1,3.2,Stretch Assignment,Nearly Ready,0.44,True,Q4 2026
+EMP0692,Operations,G4,Active,Invest,2,5,4,4,3.8,Stretch Assignment,In Development,0.49,False,Q4 2026
+EMP0693,Sales,G3,Active,HiPo,5,4,2,1,3.4,Board Exposure,Ready Now,0.43,False,Q4 2026
+EMP0700,Technology,G4,Active,HiPo,4,4,3,1,3.2,Leadership Track,In Development,0.48,True,Q4 2026
+EMP0701,Operations,G5,Active,Star,3,5,4,2,3.6,Executive Mentoring,In Development,0.5,False,Q4 2026
+EMP0706,Sales,G3,Active,Invest,2,5,3,3,3.4,External Leadership Programme,In Development,0.53,True,Q4 2026
+EMP0709,Sales,G3,Active,HiPo,4,4,4,3,3.8,Stretch Assignment,In Development,0.46,False,Q4 2026
+EMP0711,Sales,G4,Active,Invest,2,4,4,1,2.8,External Leadership Programme,Identified,0.42,False,Q4 2026
+EMP0721,People & Culture,G4,Active,Star,3,5,4,1,3.5,Executive Mentoring,Ready Now,0.52,False,Q4 2026
+EMP0731,Marketing,G3,Active,Star,3,4,2,5,3.6,Board Exposure,Nearly Ready,0.64,False,Q4 2026
+EMP0733,Finance,G4,Active,HiPo,4,5,5,1,3.9,Executive Mentoring,In Development,0.36,False,Q4 2026
+EMP0734,People & Culture,G5,Active,Star,3,5,3,4,3.9,External Leadership Programme,In Development,0.61,False,Q4 2026
+EMP0739,Technology,G3,Active,Invest,2,5,4,1,3.2,Board Exposure,In Development,0.5,True,Q4 2026
+EMP0740,Sales,G5,Active,Star,3,5,1,5,3.8,Executive Mentoring,In Development,0.58,False,Q4 2026
+EMP0741,Technology,G5,Active,HiPo,4,4,3,1,3.2,Leadership Track,Ready Now,0.39,False,Q4 2026
+EMP0743,Marketing,G3,Active,Invest,2,4,2,2,2.7,Leadership Track,Nearly Ready,0.51,True,Q4 2026
+EMP0747,Sales,G5,Active,Star,3,5,3,3,3.7,External Leadership Programme,Nearly Ready,0.53,False,Q4 2026
+EMP0752,Operations,G3,Active,Invest,2,5,1,5,3.5,Leadership Track,In Development,0.66,False,Q4 2026
+EMP0753,Finance,G4,Active,HiPo,4,4,4,2,3.6,Cross Functional Rotation,In Development,0.4,False,Q4 2026
+EMP0755,People & Culture,G5,Active,Star,3,4,3,4,3.5,Cross Functional Rotation,Nearly Ready,0.41,False,Q4 2026
+EMP0757,Technology,G5,Active,HiPo,4,4,2,4,3.7,Stretch Assignment,Nearly Ready,0.63,False,Q4 2026
+EMP0760,Marketing,G4,Active,Invest,2,4,3,5,3.5,Board Exposure,Ready Now,0.53,True,Q4 2026
+EMP0761,Operations,G5,Active,Star,3,5,1,4,3.6,Executive Mentoring,In Development,0.69,False,Q4 2026
+EMP0763,Finance,G3,Active,HiPo,4,4,1,1,2.9,Executive Mentoring,Ready Now,0.59,False,Q4 2026
+EMP0765,People & Culture,G3,Active,Star,3,5,2,2,3.3,Leadership Track,Identified,0.53,False,Q4 2026
+EMP0770,Sales,G5,Active,Invest,2,4,4,2,3.0,Leadership Track,Nearly Ready,0.49,True,Q4 2026
+EMP0772,Technology,G4,Active,HiPo,4,4,2,3,3.5,Executive Mentoring,Nearly Ready,0.55,True,Q4 2026
+EMP0775,Technology,G4,Active,Star,3,5,5,3,4.0,External Leadership Programme,Nearly Ready,0.41,False,Q4 2026
+EMP0777,Sales,G3,Active,Star,3,5,3,1,3.3,Leadership Track,In Development,0.45,False,Q4 2026
+EMP0783,Finance,G5,Active,Star,3,4,5,2,3.4,External Leadership Programme,Ready Now,0.53,False,Q4 2026
+EMP0784,People & Culture,G3,Active,HiPo,4,4,4,3,3.8,Executive Mentoring,Nearly Ready,0.37,False,Q4 2026
+EMP0787,Finance,G4,Active,Star,3,4,2,3,3.2,Cross Functional Rotation,Nearly Ready,0.56,False,Q4 2026
+EMP0788,Operations,G4,Active,Star,3,4,1,3,3.0,Board Exposure,Identified,0.61,False,Q4 2026
+EMP0791,Finance,G3,Active,HiPo,4,4,1,4,3.5,Cross Functional Rotation,Identified,0.61,True,Q4 2026
+EMP0792,Sales,G5,Active,HiPo,4,5,3,5,4.4,Leadership Track,Nearly Ready,0.43,False,Q4 2026
+EMP0795,Marketing,G4,Active,Invest,2,4,1,5,3.1,External Leadership Programme,Identified,0.73,False,Q4 2026
+EMP0797,Finance,G4,Active,HiPo,4,4,2,2,3.3,Board Exposure,Ready Now,0.53,True,Q4 2026
+EMP0799,People & Culture,G5,Active,HiPo,4,5,3,4,4.2,Cross Functional Rotation,Nearly Ready,0.57,True,Q4 2026
+EMP0804,Finance,G5,Active,Star,3,5,2,3,3.5,Board Exposure,In Development,0.56,False,Q4 2026
+EMP0805,Finance,G3,Active,Invest,2,4,4,2,3.0,Stretch Assignment,Nearly Ready,0.4,False,Q4 2026
+EMP0806,Operations,G4,Active,Invest,1,5,1,2,2.6,Stretch Assignment,In Development,0.74,False,Q4 2026
+EMP0808,Finance,G5,Active,Star,3,4,4,1,3.1,External Leadership Programme,Ready Now,0.48,False,Q4 2026
+EMP0811,Operations,G5,Active,Star,3,4,1,1,2.6,Board Exposure,Identified,0.71,False,Q4 2026
+EMP0813,Technology,G4,Active,Star,3,4,1,3,3.0,External Leadership Programme,In Development,0.63,False,Q4 2026
+EMP0815,Sales,G4,Active,Invest,2,5,3,2,3.2,Stretch Assignment,Nearly Ready,0.61,True,Q4 2026
+EMP0819,Operations,G3,Active,Star,3,5,3,2,3.5,Cross Functional Rotation,Nearly Ready,0.5,False,Q4 2026
+EMP0823,Technology,G3,Active,Star,3,5,4,2,3.6,Cross Functional Rotation,In Development,0.45,False,Q4 2026
+EMP0825,People & Culture,G5,Active,Star,3,4,5,2,3.4,Stretch Assignment,In Development,0.51,False,Q4 2026
+EMP0829,Finance,G4,Active,Star,3,4,1,1,2.6,Cross Functional Rotation,Ready Now,0.59,True,Q4 2026
+EMP0834,Operations,G4,Active,Star,3,5,4,3,3.9,Stretch Assignment,Ready Now,0.44,False,Q4 2026
+EMP0837,People & Culture,G3,Active,HiPo,4,4,1,3,3.3,Stretch Assignment,In Development,0.69,False,Q4 2026
+EMP0839,Marketing,G5,Active,HiPo,4,4,4,2,3.6,Executive Mentoring,Ready Now,0.35,True,Q4 2026
+EMP0840,People & Culture,G5,Active,Star,3,5,5,4,4.2,Leadership Track,Ready Now,0.4,False,Q4 2026
+EMP0846,Marketing,G3,Active,HiPo,5,4,1,2,3.4,Stretch Assignment,Ready Now,0.48,False,Q4 2026
+EMP0848,Finance,G3,Active,HiPo,4,4,1,4,3.5,External Leadership Programme,Ready Now,0.7,True,Q4 2026
+EMP0857,Finance,G5,Active,HiPo,4,5,4,2,4.0,Board Exposure,Ready Now,0.52,False,Q4 2026
+EMP0859,Technology,G3,Active,HiPo,4,4,2,5,3.9,External Leadership Programme,In Development,0.51,False,Q4 2026
+EMP0860,Technology,G3,Active,Invest,2,5,1,4,3.3,Cross Functional Rotation,Identified,0.65,False,Q4 2026
+EMP0861,Technology,G3,Active,Star,3,4,1,4,3.2,External Leadership Programme,Nearly Ready,0.58,False,Q4 2026
+EMP0870,Sales,G4,Active,Star,3,5,1,3,3.4,Executive Mentoring,Ready Now,0.69,False,Q4 2026
+EMP0887,Finance,G4,Active,Star,3,4,3,3,3.4,Executive Mentoring,Nearly Ready,0.45,False,Q4 2026
+EMP0888,Finance,G4,Active,Star,3,5,3,2,3.5,Cross Functional Rotation,Ready Now,0.49,False,Q4 2026
+EMP0891,Finance,G4,Active,Star,3,4,4,1,3.1,External Leadership Programme,Nearly Ready,0.4,False,Q4 2026
+EMP0893,Finance,G4,Active,Invest,2,5,3,3,3.4,Leadership Track,In Development,0.58,False,Q4 2026
+EMP0895,Finance,G4,Active,Star,3,4,4,1,3.1,Cross Functional Rotation,Nearly Ready,0.51,False,Q4 2026
+EMP0907,People & Culture,G5,Active,Star,3,4,5,4,3.8,Leadership Track,In Development,0.49,False,Q4 2026
+EMP0913,Marketing,G4,Active,Invest,2,5,2,5,3.6,Leadership Track,Ready Now,0.68,True,Q4 2026
+EMP0916,Operations,G3,Active,HiPo,4,4,2,5,3.9,Stretch Assignment,Ready Now,0.56,False,Q4 2026
+EMP0928,Technology,G3,Active,Star,3,4,4,3,3.5,Stretch Assignment,Identified,0.44,True,Q4 2026
+EMP0929,Technology,G3,Active,Invest,2,4,4,3,3.2,Board Exposure,Ready Now,0.58,False,Q4 2026
+EMP0932,Operations,G3,Active,Star,3,4,4,2,3.3,Stretch Assignment,Ready Now,0.42,False,Q4 2026
+EMP0940,Finance,G5,Active,Invest,2,5,2,4,3.5,Leadership Track,Ready Now,0.56,False,Q4 2026
+EMP0946,Marketing,G5,Active,Star,3,5,3,2,3.5,Executive Mentoring,Nearly Ready,0.61,False,Q4 2026
+EMP0947,Technology,G4,Active,Star,3,4,4,3,3.5,Leadership Track,Ready Now,0.4,False,Q4 2026
+EMP0948,Technology,G3,Active,HiPo,4,4,1,2,3.1,Leadership Track,In Development,0.56,False,Q4 2026
+EMP0949,People & Culture,G5,Active,HiPo,4,4,2,3,3.5,Leadership Track,Ready Now,0.51,False,Q4 2026
+EMP0950,Sales,G4,Active,Star,3,4,1,1,2.6,External Leadership Programme,Nearly Ready,0.72,False,Q4 2026
+EMP0951,Technology,G3,Active,HiPo,4,4,4,2,3.6,Executive Mentoring,Identified,0.51,True,Q4 2026
+EMP0953,Finance,G5,Active,Star,3,4,1,3,3.0,Cross Functional Rotation,Identified,0.56,False,Q4 2026
+EMP0954,Operations,G5,Active,HiPo,4,4,3,1,3.2,Cross Functional Rotation,Ready Now,0.45,False,Q4 2026
+EMP0959,Sales,G5,Active,HiPo,4,4,2,5,3.9,Stretch Assignment,Nearly Ready,0.54,False,Q4 2026
+EMP0962,Technology,G4,Active,Star,3,4,4,3,3.5,Executive Mentoring,Ready Now,0.42,False,Q4 2026
+EMP0964,Marketing,G5,Active,Invest,1,4,2,4,2.8,Board Exposure,Nearly Ready,0.75,False,Q4 2026
+EMP0965,Finance,G3,Active,Star,3,5,2,3,3.5,Executive Mentoring,In Development,0.55,True,Q4 2026
+EMP0968,Technology,G5,Active,HiPo,5,4,1,3,3.6,Stretch Assignment,Ready Now,0.45,False,Q4 2026
+EMP0969,Operations,G4,Active,Star,3,5,4,5,4.2,Stretch Assignment,Identified,0.5,False,Q4 2026
+EMP0970,Operations,G4,Active,Invest,2,5,1,5,3.5,Executive Mentoring,Ready Now,0.67,False,Q4 2026
+EMP0971,Operations,G5,Active,Invest,2,5,4,3,3.6,Executive Mentoring,In Development,0.48,False,Q4 2026
+EMP0982,Operations,G4,Active,Star,3,4,3,2,3.1,External Leadership Programme,In Development,0.4,False,Q4 2026
+EMP0983,Operations,G4,Active,HiPo,4,4,5,4,4.1,Cross Functional Rotation,Nearly Ready,0.32,False,Q4 2026
+EMP0986,Technology,G4,Active,Invest,2,4,1,3,2.8,Executive Mentoring,Identified,0.69,False,Q4 2026
+EMP0987,Marketing,G3,Active,HiPo,4,4,1,1,2.9,Executive Mentoring,Ready Now,0.49,False,Q4 2026
+EMP0988,Marketing,G5,Active,Invest,2,4,4,1,2.8,Executive Mentoring,Identified,0.57,False,Q4 2026
+EMP0994,Sales,G5,Active,Star,3,5,1,1,3.0,Cross Functional Rotation,Ready Now,0.73,False,Q4 2026
+EMP0997,Sales,G3,Active,HiPo,4,4,5,4,4.1,Board Exposure,In Development,0.44,False,Q4 2026

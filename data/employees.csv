@@ -1,0 +1,1001 @@
+employee_id,name,department,role,grade,salary_myr,manager_id,tenure_years
+EMP0001,Norhaslinda Ain,Marketing,Marketing Analyst,G3,6483.1,EMP0001,4.1
+EMP0002,Nurul Rahayu,Marketing,Marketing Manager,G5,10434.69,EMP0001,6.6
+EMP0003,Meena Rajan,Technology,Tech Lead,G5,10132.68,EMP0001,3.4
+EMP0004,Shahrul Nizam,Sales,Sales Executive,G4,8767.8,EMP0001,12.2
+EMP0005,Tan Mei Ling,Technology,Tech Lead,G4,8020.75,EMP0001,2.8
+EMP0006,Norhaslinda Hidayah,Sales,Sales Executive,G4,9542.48,EMP0001,9.3
+EMP0007,Shanthi Thiagarajan,Operations,Operations Analyst,G4,7236.4,EMP0001,4.8
+EMP0008,Shahrul Rahman,People & Culture,HR Manager,G3,6409.14,EMP0001,1.2
+EMP0009,Wong Siew Yin,Finance,Financial Analyst,G3,5760.25,EMP0001,7.1
+EMP0010,Priya Gopal,People & Culture,HR Analyst,G5,11334.89,EMP0001,14.1
+EMP0011,Koh Weng Fatt,Marketing,Marketing Analyst,G5,13645.63,EMP0003,7.2
+EMP0012,Shahrul Nadia,Marketing,Marketing Manager,G3,6369.23,EMP0001,3.8
+EMP0013,Lee Weng Fatt,Sales,Senior Sales Executive,G3,5421.97,EMP0010,13.2
+EMP0014,Vinod Rajan,Sales,Senior Sales Executive,G5,12294.26,EMP0005,2.5
+EMP0015,Mohammad Ibrahim,People & Culture,HR Manager,G5,12142.17,EMP0010,6.3
+EMP0016,Ramesh Gopal,Sales,Sales Executive,G3,6722.21,EMP0003,9.6
+EMP0017,Lavanya Kumar,Finance,Senior Financial Analyst,G4,8787.67,EMP0008,8.2
+EMP0018,Anitha Devi,Marketing,Marketing Manager,G3,6363.42,EMP0009,11.4
+EMP0019,Azman Ismail,People & Culture,Senior HR Analyst,G3,5907.45,EMP0005,14.6
+EMP0020,Farah Nizam,Finance,Finance Manager,G4,9525.01,EMP0009,9.3
+EMP0021,Nurul Ismail,Technology,Tech Lead,G5,14592.47,EMP0010,5.2
+EMP0022,Norhaslinda Hidayah,People & Culture,Senior HR Analyst,G3,5115.85,EMP0010,14.2
+EMP0023,Abdul Ibrahim,Finance,Finance Manager,G3,5256.78,EMP0008,14.2
+EMP0024,Loh Weng Fatt,Operations,Senior Analyst,G3,6857.83,EMP0004,10.8
+EMP0025,Lim Li Ping,People & Culture,Senior HR Analyst,G5,12257.43,EMP0004,3.8
+EMP0026,Siti Ain,Operations,Operations Analyst,G5,11101.09,EMP0002,10.8
+EMP0027,Azman Hafiz,Finance,Senior Financial Analyst,G3,6028.31,EMP0005,10.2
+EMP0028,Nurul Ain,Marketing,Marketing Manager,G5,12363.36,EMP0008,12.2
+EMP0029,Khairul Anwar,Marketing,Senior Marketing Analyst,G4,8270.74,EMP0008,13.0
+EMP0030,Siti Rahayu,Marketing,Marketing Analyst,G3,5805.24,EMP0006,12.1
+EMP0031,Ainul Ismail,Technology,Tech Lead,G4,7420.55,EMP0003,4.5
+EMP0032,Zulkifli Nizam,Finance,Senior Financial Analyst,G5,10489.54,EMP0009,12.6
+EMP0033,Mohammad Rizal,Technology,Software Engineer,G4,8456.92,EMP0004,13.0
+EMP0034,Meena Babu,Finance,Senior Financial Analyst,G4,9779.55,EMP0008,4.6
+EMP0035,Rozita Yusof,Operations,Operations Manager,G5,12433.36,EMP0004,4.8
+EMP0036,Kumar Subramaniam,Operations,Operations Analyst,G5,11568.02,EMP0001,9.0
+EMP0037,Rozita Ain,Operations,Operations Analyst,G3,6921.56,EMP0002,12.8
+EMP0038,Rajesh Gopal,Marketing,Marketing Analyst,G4,7359.66,EMP0010,4.1
+EMP0039,Lee Weng Fatt,Finance,Senior Financial Analyst,G5,12918.36,EMP0009,5.1
+EMP0040,Yap Siew Yin,Marketing,Senior Marketing Analyst,G3,5531.23,EMP0003,10.2
+EMP0041,Azman Rahayu,Finance,Financial Analyst,G4,8863.48,EMP0010,14.9
+EMP0042,Ng Chee Keong,Operations,Senior Analyst,G3,6866.52,EMP0002,13.2
+EMP0043,Mohan Thiagarajan,Sales,Sales Manager,G5,11512.59,EMP0009,0.6
+EMP0044,Abdul Rahman,Marketing,Marketing Analyst,G3,5528.93,EMP0002,11.3
+EMP0045,Koh Jia Wen,Operations,Operations Analyst,G5,11714.4,EMP0005,7.8
+EMP0046,Teh Chee Keong,Finance,Financial Analyst,G5,12117.88,EMP0005,1.1
+EMP0047,Rajesh Devi,Marketing,Senior Marketing Analyst,G3,6482.46,EMP0009,10.7
+EMP0048,Mohd Hafiz,Finance,Finance Manager,G3,6091.18,EMP0006,8.9
+EMP0049,Khairul Rahayu,Finance,Senior Financial Analyst,G4,9696.94,EMP0001,13.5
+EMP0050,Suresh Thiagarajan,Marketing,Marketing Analyst,G4,9340.35,EMP0007,14.6
+EMP0051,Teh Jia Wen,Technology,Software Engineer,G3,6762.83,EMP0001,3.1
+EMP0052,Priya Selvam,Sales,Sales Manager,G5,14053.75,EMP0005,2.8
+EMP0053,Siti Farid,Finance,Senior Financial Analyst,G3,5399.15,EMP0008,5.6
+EMP0054,Chong Weng Fatt,Marketing,Marketing Analyst,G4,7984.79,EMP0002,14.5
+EMP0055,Nurul Ismail,Operations,Senior Analyst,G5,14905.75,EMP0009,5.3
+EMP0056,Ramesh Krishnan,People & Culture,HR Analyst,G5,14812.67,EMP0005,1.1
+EMP0057,Kavitha Das,Marketing,Senior Marketing Analyst,G4,8818.63,EMP0009,2.2
+EMP0058,Meena Prasad,Finance,Finance Manager,G4,7005.07,EMP0009,10.5
+EMP0059,Lavanya Devi,Technology,Senior Engineer,G4,7209.92,EMP0006,9.5
+EMP0060,Mohan Rajan,Marketing,Senior Marketing Analyst,G5,11546.42,EMP0007,5.2
+EMP0061,Rozita Hashim,Technology,Software Engineer,G4,8994.79,EMP0007,10.3
+EMP0062,Teh Li Ping,People & Culture,Senior HR Analyst,G5,14168.63,EMP0005,4.7
+EMP0063,Deepa Babu,Operations,Operations Manager,G4,8394.96,EMP0008,10.3
+EMP0064,Anitha Devi,Marketing,Marketing Analyst,G5,10423.98,EMP0009,10.1
+EMP0065,Siti Hidayah,Technology,Tech Lead,G4,7673.92,EMP0004,2.6
+EMP0066,Ramesh Murugesh,Operations,Operations Analyst,G4,8243.32,EMP0010,3.3
+EMP0067,Shahrul Rizal,Sales,Sales Executive,G3,6312.12,EMP0001,13.4
+EMP0068,Nur Hafiz,Technology,Software Engineer,G5,12589.79,EMP0001,8.6
+EMP0069,Cheah Sheau Tyng,Sales,Sales Manager,G5,14939.46,EMP0010,5.1
+EMP0070,Norhaslinda Mardhiah,Marketing,Marketing Manager,G4,9491.71,EMP0009,7.0
+EMP0071,Deepa Prasad,Sales,Senior Sales Executive,G4,9255.33,EMP0005,11.6
+EMP0072,Chong Jia Wen,Technology,Senior Engineer,G4,7232.45,EMP0005,3.9
+EMP0073,Kavitha Devi,Operations,Operations Analyst,G3,5301.66,EMP0007,10.6
+EMP0074,Goh Jia Wen,Sales,Senior Sales Executive,G4,8627.83,EMP0007,1.4
+EMP0075,Farah Rahman,Operations,Operations Manager,G3,6713.46,EMP0010,6.0
+EMP0076,Nur Rahayu,Sales,Senior Sales Executive,G5,13737.58,EMP0009,12.1
+EMP0077,Chan Chee Keong,People & Culture,Senior HR Analyst,G4,7087.07,EMP0006,10.2
+EMP0078,Rajesh Devi,Sales,Sales Executive,G5,12670.62,EMP0007,9.1
+EMP0079,Chong Sock Huang,Marketing,Senior Marketing Analyst,G3,6733.7,EMP0003,1.2
+EMP0080,Ng Sheau Tyng,Sales,Senior Sales Executive,G4,9283.69,EMP0007,4.5
+EMP0081,Lee Weng Fatt,Finance,Senior Financial Analyst,G3,6498.05,EMP0001,15.0
+EMP0082,Rozita Hafiz,Finance,Finance Manager,G3,6508.47,EMP0004,3.4
+EMP0083,Chan Boon Keat,Technology,Software Engineer,G4,9008.38,EMP0010,14.2
+EMP0084,Abdul Ain,People & Culture,HR Analyst,G5,13036.24,EMP0002,11.8
+EMP0085,Kavitha Devi,Operations,Operations Analyst,G4,8727.39,EMP0007,6.3
+EMP0086,Ganesh Devi,Operations,Operations Manager,G5,11214.25,EMP0005,12.8
+EMP0087,Anitha Kumar,Operations,Operations Analyst,G4,8598.24,EMP0006,1.5
+EMP0088,Chan Chee Keong,Sales,Senior Sales Executive,G3,5867.05,EMP0006,9.7
+EMP0089,Ganesh Murugesh,Sales,Sales Executive,G5,12608.73,EMP0005,9.4
+EMP0090,Abdul Ismail,Sales,Senior Sales Executive,G5,12962.37,EMP0006,12.8
+EMP0091,Foo Siew Yin,Sales,Sales Executive,G4,8709.55,EMP0007,5.4
+EMP0092,Meena Thiagarajan,Technology,Senior Engineer,G3,5709.65,EMP0005,5.4
+EMP0093,Ramesh Murugesh,People & Culture,HR Manager,G3,6033.25,EMP0004,1.7
+EMP0094,Nurul Rahman,Operations,Operations Analyst,G5,12380.47,EMP0008,7.0
+EMP0095,Vinod Krishnan,Technology,Senior Engineer,G5,11216.53,EMP0010,5.9
+EMP0096,Lee Mei Ling,Sales,Sales Manager,G5,11653.96,EMP0008,4.4
+EMP0097,Suresh Nair,Marketing,Marketing Analyst,G4,7358.66,EMP0009,14.3
+EMP0098,Shanthi Das,Technology,Tech Lead,G4,7829.5,EMP0010,14.7
+EMP0099,Vinod Pillai,Finance,Financial Analyst,G4,7682.45,EMP0003,4.9
+EMP0100,Tan Sheau Tyng,People & Culture,HR Analyst,G3,6106.72,EMP0003,9.7
+EMP0101,Abdul Mardhiah,Finance,Finance Manager,G4,8408.19,EMP0008,5.4
+EMP0102,Rajesh Pillai,Sales,Sales Executive,G3,5801.41,EMP0002,8.9
+EMP0103,Cheah Li Ping,Technology,Tech Lead,G4,7255.54,EMP0004,2.2
+EMP0104,Ramesh Das,Operations,Operations Analyst,G5,11901.89,EMP0008,4.8
+EMP0105,Khairul Rahayu,Operations,Operations Manager,G3,6219.26,EMP0002,14.2
+EMP0106,Ahmad Rizal,People & Culture,HR Manager,G3,5314.11,EMP0003,8.5
+EMP0107,Mohan Sundaram,Sales,Sales Manager,G5,12349.56,EMP0001,3.9
+EMP0108,Shanthi Prasad,Sales,Sales Executive,G5,11167.12,EMP0005,11.9
+EMP0109,Nurul Farid,Technology,Senior Engineer,G3,6089.12,EMP0003,13.7
+EMP0110,Tan Hui Shan,Technology,Senior Engineer,G5,13744.79,EMP0010,13.9
+EMP0111,Yap Mei Ling,Marketing,Senior Marketing Analyst,G5,12012.54,EMP0005,7.8
+EMP0112,Siti Anwar,Operations,Operations Analyst,G4,9203.6,EMP0010,4.1
+EMP0113,Nur Ibrahim,Operations,Operations Manager,G3,6999.14,EMP0005,8.9
+EMP0114,Tan Hui Shan,Marketing,Senior Marketing Analyst,G4,7544.47,EMP0010,6.8
+EMP0115,Goh Pei Sze,People & Culture,Senior HR Analyst,G4,7963.17,EMP0002,12.9
+EMP0116,Farah Rahman,Sales,Senior Sales Executive,G5,14725.97,EMP0009,1.0
+EMP0117,Deepa Selvam,People & Culture,HR Analyst,G4,9594.73,EMP0001,10.0
+EMP0118,Siti Rahman,Finance,Financial Analyst,G5,11808.9,EMP0008,9.6
+EMP0119,Shanthi Babu,Operations,Operations Analyst,G4,8314.35,EMP0008,2.3
+EMP0120,Siti Mardhiah,Technology,Tech Lead,G3,5621.5,EMP0001,8.5
+EMP0121,Mohan Rajan,Finance,Senior Financial Analyst,G3,6295.42,EMP0003,7.7
+EMP0122,Suresh Selvam,Marketing,Senior Marketing Analyst,G4,9504.17,EMP0008,4.0
+EMP0123,Teh Beng Huat,Technology,Tech Lead,G5,13731.46,EMP0003,13.0
+EMP0124,Foo Li Ping,Sales,Senior Sales Executive,G5,11335.86,EMP0001,4.6
+EMP0125,Chong Teck Soon,Operations,Operations Manager,G4,9595.78,EMP0008,8.3
+EMP0126,Rozita Rizal,Operations,Senior Analyst,G4,9798.56,EMP0004,14.7
+EMP0127,Goh Weng Fatt,Technology,Senior Engineer,G3,5636.35,EMP0008,10.7
+EMP0128,Anitha Subramaniam,Marketing,Marketing Analyst,G4,9894.47,EMP0003,7.8
+EMP0129,Mohd Mardhiah,Finance,Senior Financial Analyst,G3,6051.9,EMP0008,0.7
+EMP0130,Ramesh Prasad,Marketing,Marketing Analyst,G3,5938.98,EMP0005,5.4
+EMP0131,Meena Thiagarajan,Finance,Senior Financial Analyst,G5,14296.71,EMP0007,14.3
+EMP0132,Lee Pei Sze,Sales,Sales Manager,G3,6234.92,EMP0004,9.7
+EMP0133,Mohan Thiagarajan,Finance,Senior Financial Analyst,G3,6520.74,EMP0002,6.9
+EMP0134,Wong Sock Huang,Finance,Financial Analyst,G4,9388.43,EMP0005,5.7
+EMP0135,Rozita Mardhiah,Operations,Senior Analyst,G5,13409.0,EMP0003,3.0
+EMP0136,Loh Boon Keat,Sales,Sales Manager,G5,11204.15,EMP0010,2.6
+EMP0137,Vinod Pillai,Sales,Senior Sales Executive,G5,10046.99,EMP0008,13.6
+EMP0138,Chan Boon Keat,Finance,Senior Financial Analyst,G4,9962.96,EMP0005,9.8
+EMP0139,Cheah Siew Yin,Sales,Senior Sales Executive,G3,6998.75,EMP0008,2.0
+EMP0140,Lavanya Prasad,Operations,Senior Analyst,G5,11476.15,EMP0007,4.5
+EMP0141,Rozita Nizam,Marketing,Marketing Analyst,G5,13725.86,EMP0005,11.7
+EMP0142,Ganesh Prasad,People & Culture,HR Analyst,G5,10950.66,EMP0005,10.3
+EMP0143,Lim Li Ping,Marketing,Marketing Analyst,G5,10485.82,EMP0001,5.0
+EMP0144,Wong Sock Huang,People & Culture,HR Manager,G3,5180.27,EMP0005,5.2
+EMP0145,Koh Sheau Tyng,Technology,Tech Lead,G4,8592.56,EMP0005,12.5
+EMP0146,Mohammad Nizam,Sales,Senior Sales Executive,G5,14351.98,EMP0002,7.3
+EMP0147,Anitha Devi,Technology,Tech Lead,G5,13372.03,EMP0007,14.5
+EMP0148,Arun Das,Sales,Sales Executive,G4,8609.72,EMP0008,5.8
+EMP0149,Lim Li Ping,Operations,Senior Analyst,G5,14701.46,EMP0002,10.3
+EMP0150,Koh Pei Sze,Operations,Senior Analyst,G5,11106.84,EMP0002,9.7
+EMP0151,Yap Mei Ling,People & Culture,HR Manager,G4,7350.03,EMP0001,14.2
+EMP0152,Meena Rajan,Finance,Financial Analyst,G5,10678.32,EMP0008,5.9
+EMP0153,Cheah Kah Wai,Sales,Sales Manager,G5,13633.0,EMP0007,10.0
+EMP0154,Ainul Nadia,People & Culture,HR Analyst,G5,11852.65,EMP0008,6.9
+EMP0155,Lee Mei Ling,Finance,Finance Manager,G4,8633.4,EMP0006,1.4
+EMP0156,Shahrul Nadia,Sales,Sales Executive,G5,11060.53,EMP0010,14.6
+EMP0157,Ainul Mardhiah,Technology,Software Engineer,G5,11026.03,EMP0009,3.5
+EMP0158,Mohammad Ibrahim,Technology,Senior Engineer,G3,6577.29,EMP0010,0.5
+EMP0159,Teh Beng Huat,People & Culture,HR Analyst,G3,6322.12,EMP0001,2.4
+EMP0160,Ramesh Rajan,Technology,Tech Lead,G4,7047.34,EMP0005,1.3
+EMP0161,Nur Ibrahim,Finance,Finance Manager,G3,5952.49,EMP0006,7.9
+EMP0162,Rajesh Kumar,Technology,Tech Lead,G3,6454.49,EMP0009,4.9
+EMP0163,Tan Jia Wen,Sales,Senior Sales Executive,G4,9058.29,EMP0008,10.8
+EMP0164,Shanthi Rajan,Finance,Senior Financial Analyst,G5,10741.67,EMP0003,4.5
+EMP0165,Shanthi Selvam,Marketing,Senior Marketing Analyst,G4,9983.88,EMP0009,4.8
+EMP0166,Mohd Hidayah,Finance,Finance Manager,G3,6705.59,EMP0009,11.0
+EMP0167,Farah Rizal,Technology,Senior Engineer,G4,9482.26,EMP0007,6.5
+EMP0168,Tan Mei Ling,People & Culture,HR Manager,G4,8122.9,EMP0003,10.5
+EMP0169,Rajesh Gopal,Finance,Financial Analyst,G4,7289.69,EMP0006,12.3
+EMP0170,Ganesh Selvam,Operations,Operations Manager,G4,9010.04,EMP0007,5.6
+EMP0171,Kavitha Pillai,Marketing,Marketing Analyst,G4,8801.23,EMP0006,2.0
+EMP0172,Tan Beng Huat,Marketing,Senior Marketing Analyst,G3,6694.55,EMP0006,12.8
+EMP0173,Shanthi Prasad,People & Culture,HR Manager,G3,6614.44,EMP0009,14.6
+EMP0174,Chan Beng Huat,Marketing,Marketing Manager,G3,6217.99,EMP0005,0.9
+EMP0175,Tan Chee Keong,People & Culture,Senior HR Analyst,G4,7018.32,EMP0003,8.7
+EMP0176,Yap Siew Yin,Marketing,Marketing Manager,G3,5183.52,EMP0009,3.6
+EMP0177,Mohammad Hafiz,Technology,Senior Engineer,G4,9164.79,EMP0010,9.1
+EMP0178,Cheah Hui Shan,Operations,Operations Analyst,G5,10407.91,EMP0008,10.1
+EMP0179,Abdul Anwar,Sales,Senior Sales Executive,G3,6509.89,EMP0002,5.5
+EMP0180,Cheah Wei Ming,Marketing,Marketing Manager,G4,8580.8,EMP0005,1.2
+EMP0181,Chong Mei Ling,Finance,Financial Analyst,G4,9835.97,EMP0003,11.6
+EMP0182,Kavitha Rajan,Finance,Senior Financial Analyst,G5,12153.28,EMP0003,6.0
+EMP0183,Koh Mei Ling,Operations,Operations Manager,G4,7216.23,EMP0001,6.8
+EMP0184,Lim Siew Yin,People & Culture,HR Manager,G4,8720.2,EMP0007,4.7
+EMP0185,Siti Rizal,Technology,Tech Lead,G4,9496.08,EMP0006,1.8
+EMP0186,Farah Nizam,Operations,Senior Analyst,G5,10393.24,EMP0005,11.3
+EMP0187,Chong Pei Sze,Technology,Software Engineer,G5,13166.12,EMP0009,7.9
+EMP0188,Suresh Babu,Marketing,Marketing Analyst,G3,5205.61,EMP0005,3.4
+EMP0189,Ganesh Gopal,Marketing,Marketing Analyst,G3,6902.58,EMP0008,7.2
+EMP0190,Anitha Pillai,Sales,Sales Manager,G5,13214.96,EMP0010,5.2
+EMP0191,Rajesh Krishnan,Sales,Sales Executive,G4,8326.62,EMP0005,12.0
+EMP0192,Tan Weng Fatt,Operations,Operations Analyst,G4,8385.23,EMP0001,1.3
+EMP0193,Kumar Kumar,Finance,Finance Manager,G5,12535.34,EMP0008,8.9
+EMP0194,Ahmad Hidayah,Sales,Sales Manager,G5,10941.2,EMP0010,7.4
+EMP0195,Deepa Murugesh,Finance,Senior Financial Analyst,G5,10421.65,EMP0003,1.1
+EMP0196,Goh Beng Huat,Operations,Operations Manager,G5,10793.73,EMP0006,13.8
+EMP0197,Azman Anwar,People & Culture,HR Manager,G5,10261.83,EMP0006,1.5
+EMP0198,Tan Li Ping,Sales,Senior Sales Executive,G4,9171.2,EMP0010,13.2
+EMP0199,Priya Das,Marketing,Marketing Analyst,G4,7930.7,EMP0007,2.4
+EMP0200,Arun Thiagarajan,Operations,Senior Analyst,G5,13958.31,EMP0003,10.2
+EMP0201,Ng Chee Keong,Operations,Operations Analyst,G5,13352.28,EMP0009,5.7
+EMP0202,Foo Beng Huat,Technology,Senior Engineer,G4,7576.02,EMP0003,2.7
+EMP0203,Koh Beng Huat,Finance,Finance Manager,G5,14175.6,EMP0009,1.0
+EMP0204,Ganesh Gopal,Operations,Operations Analyst,G5,11883.6,EMP0003,3.1
+EMP0205,Nur Hashim,Technology,Tech Lead,G4,7131.08,EMP0006,10.3
+EMP0206,Koh Sheau Tyng,People & Culture,HR Manager,G4,7702.01,EMP0004,5.0
+EMP0207,Teh Kah Wai,Technology,Senior Engineer,G5,14735.65,EMP0008,7.2
+EMP0208,Ainul Rahman,Operations,Operations Manager,G4,9898.8,EMP0004,12.1
+EMP0209,Lavanya Rajan,Finance,Finance Manager,G4,9622.35,EMP0009,14.0
+EMP0210,Suresh Subramaniam,Finance,Senior Financial Analyst,G3,6526.23,EMP0005,7.0
+EMP0211,Lim Kah Wai,Sales,Sales Executive,G3,6633.41,EMP0006,14.0
+EMP0212,Farah Ismail,Operations,Senior Analyst,G3,5772.33,EMP0002,5.9
+EMP0213,Koh Sheau Tyng,Finance,Finance Manager,G5,11676.45,EMP0003,2.5
+EMP0214,Zulkifli Ain,Sales,Sales Manager,G3,6517.68,EMP0008,7.0
+EMP0215,Vinod Selvam,Finance,Senior Financial Analyst,G3,6669.93,EMP0009,14.1
+EMP0216,Ganesh Gopal,Finance,Senior Financial Analyst,G3,5602.3,EMP0001,4.0
+EMP0217,Khairul Ibrahim,Sales,Sales Executive,G3,6673.38,EMP0008,9.2
+EMP0218,Lee Li Ping,Operations,Operations Analyst,G5,10717.88,EMP0007,0.5
+EMP0219,Azman Ibrahim,Sales,Sales Executive,G5,13341.07,EMP0009,14.6
+EMP0220,Chong Boon Keat,Operations,Operations Manager,G5,10101.67,EMP0008,1.1
+EMP0221,Arun Devi,Marketing,Marketing Analyst,G4,9365.56,EMP0006,4.0
+EMP0222,Suresh Subramaniam,Operations,Operations Manager,G4,7400.23,EMP0006,8.4
+EMP0223,Norhaslinda Nizam,Marketing,Senior Marketing Analyst,G5,12392.66,EMP0003,12.3
+EMP0224,Koh Boon Keat,Sales,Sales Executive,G4,7604.77,EMP0004,13.3
+EMP0225,Abdul Nadia,Operations,Senior Analyst,G5,12367.0,EMP0001,11.4
+EMP0226,Chan Hui Shan,Finance,Finance Manager,G4,7819.65,EMP0006,6.8
+EMP0227,Mohan Babu,Sales,Senior Sales Executive,G3,5992.41,EMP0008,5.8
+EMP0228,Azman Rahman,Finance,Finance Manager,G4,7236.78,EMP0010,14.9
+EMP0229,Meena Selvam,People & Culture,HR Analyst,G3,5655.84,EMP0005,4.9
+EMP0230,Cheah Kah Wai,Technology,Tech Lead,G4,8054.64,EMP0001,11.0
+EMP0231,Arun Pillai,People & Culture,HR Manager,G3,5150.08,EMP0007,5.8
+EMP0232,Siti Nizam,Finance,Financial Analyst,G5,13390.44,EMP0008,1.0
+EMP0233,Khairul Hidayah,Marketing,Senior Marketing Analyst,G4,8148.56,EMP0010,1.0
+EMP0234,Goh Siew Yin,People & Culture,Senior HR Analyst,G4,9289.25,EMP0010,2.5
+EMP0235,Ong Kah Wai,Marketing,Senior Marketing Analyst,G3,6921.04,EMP0001,11.2
+EMP0236,Mohan Sundaram,Operations,Operations Analyst,G4,9324.89,EMP0008,3.6
+EMP0237,Deepa Devi,Sales,Sales Executive,G3,5271.46,EMP0002,7.1
+EMP0238,Koh Boon Keat,Marketing,Senior Marketing Analyst,G5,11737.13,EMP0002,8.5
+EMP0239,Kavitha Devi,Technology,Tech Lead,G5,14636.62,EMP0003,12.0
+EMP0240,Anitha Murugesh,Technology,Software Engineer,G3,6580.75,EMP0001,5.7
+EMP0241,Meena Murugesh,Operations,Operations Analyst,G5,14421.23,EMP0002,5.0
+EMP0242,Loh Mei Ling,Operations,Senior Analyst,G4,9470.02,EMP0002,2.3
+EMP0243,Arun Gopal,Sales,Senior Sales Executive,G5,12586.8,EMP0003,13.2
+EMP0244,Suresh Das,Technology,Software Engineer,G4,8508.59,EMP0001,12.6
+EMP0245,Kumar Das,Technology,Software Engineer,G4,9804.21,EMP0004,5.5
+EMP0246,Mohan Gopal,Finance,Senior Financial Analyst,G3,6270.11,EMP0009,4.5
+EMP0247,Mohammad Anwar,Operations,Operations Analyst,G5,13204.94,EMP0010,14.2
+EMP0248,Nurul Farid,Operations,Operations Manager,G5,11688.1,EMP0010,1.1
+EMP0249,Rajesh Murugesh,Marketing,Marketing Manager,G4,8953.39,EMP0010,6.5
+EMP0250,Ramesh Das,Marketing,Marketing Manager,G4,8925.72,EMP0005,7.5
+EMP0251,Lee Siew Yin,Sales,Sales Executive,G5,10299.57,EMP0008,6.5
+EMP0252,Goh Chee Keong,Operations,Operations Analyst,G4,9584.46,EMP0006,11.1
+EMP0253,Yap Sock Huang,People & Culture,HR Manager,G5,10530.92,EMP0004,7.3
+EMP0254,Lee Sheau Tyng,Technology,Software Engineer,G3,5580.42,EMP0007,13.0
+EMP0255,Ong Hui Shan,Technology,Senior Engineer,G5,13605.64,EMP0004,11.6
+EMP0256,Siti Hashim,Sales,Senior Sales Executive,G4,7069.53,EMP0007,7.8
+EMP0257,Arun Murugesh,People & Culture,HR Analyst,G3,5562.71,EMP0010,13.3
+EMP0258,Chan Siew Yin,People & Culture,HR Manager,G3,6694.34,EMP0007,2.4
+EMP0259,Ong Boon Keat,Sales,Senior Sales Executive,G3,5801.16,EMP0010,8.6
+EMP0260,Arun Gopal,Finance,Senior Financial Analyst,G5,12251.77,EMP0009,4.6
+EMP0261,Teh Chee Keong,Finance,Financial Analyst,G3,5787.81,EMP0006,8.6
+EMP0262,Norhaslinda Nadia,Technology,Tech Lead,G5,12006.94,EMP0001,1.2
+EMP0263,Anitha Pillai,Sales,Sales Manager,G4,7446.82,EMP0009,2.5
+EMP0264,Vinod Murugesh,Sales,Sales Manager,G5,14213.01,EMP0010,5.4
+EMP0265,Priya Selvam,Marketing,Marketing Manager,G4,8424.68,EMP0001,5.8
+EMP0266,Loh Beng Huat,Operations,Senior Analyst,G5,14360.5,EMP0001,9.2
+EMP0267,Arun Sundaram,Operations,Operations Manager,G3,6442.8,EMP0010,7.5
+EMP0268,Priya Nair,Operations,Senior Analyst,G3,6643.32,EMP0004,1.0
+EMP0269,Ong Beng Huat,Finance,Senior Financial Analyst,G4,8256.34,EMP0007,10.5
+EMP0270,Anitha Prasad,Operations,Senior Analyst,G5,13637.01,EMP0003,8.0
+EMP0271,Anitha Rajan,Sales,Sales Manager,G4,7941.26,EMP0003,7.2
+EMP0272,Siti Rahman,People & Culture,HR Manager,G5,13403.73,EMP0005,9.3
+EMP0273,Kavitha Sundaram,Operations,Senior Analyst,G3,6882.97,EMP0005,11.7
+EMP0274,Mohan Das,Marketing,Senior Marketing Analyst,G4,8439.41,EMP0009,14.0
+EMP0275,Abdul Farid,Finance,Finance Manager,G5,12715.95,EMP0007,12.4
+EMP0276,Deepa Nair,People & Culture,HR Manager,G3,5692.73,EMP0008,10.0
+EMP0277,Meena Gopal,Technology,Tech Lead,G4,9799.07,EMP0005,2.5
+EMP0278,Ahmad Ain,Technology,Software Engineer,G3,6339.67,EMP0009,3.8
+EMP0279,Kumar Pillai,Sales,Senior Sales Executive,G5,12362.02,EMP0003,0.6
+EMP0280,Chong Boon Keat,Sales,Sales Manager,G4,8432.35,EMP0004,11.5
+EMP0281,Lavanya Thiagarajan,Marketing,Marketing Analyst,G3,6304.6,EMP0004,8.3
+EMP0282,Ainul Rizal,Finance,Financial Analyst,G4,9646.73,EMP0003,14.0
+EMP0283,Abdul Hashim,Sales,Sales Executive,G5,14810.66,EMP0005,13.2
+EMP0284,Ainul Ibrahim,Operations,Operations Analyst,G4,7853.68,EMP0009,8.1
+EMP0285,Loh Boon Keat,Sales,Senior Sales Executive,G3,6617.63,EMP0006,2.9
+EMP0286,Mohammad Hashim,Marketing,Marketing Analyst,G3,6473.24,EMP0005,8.7
+EMP0287,Mohammad Hafiz,Marketing,Senior Marketing Analyst,G4,8545.84,EMP0002,6.3
+EMP0288,Chong Boon Keat,Sales,Senior Sales Executive,G3,5013.66,EMP0007,3.9
+EMP0289,Khairul Ain,Operations,Operations Manager,G5,10057.18,EMP0006,10.5
+EMP0290,Ganesh Das,Sales,Senior Sales Executive,G3,5810.83,EMP0009,13.9
+EMP0291,Siti Hafiz,Marketing,Marketing Analyst,G5,14580.65,EMP0005,5.8
+EMP0292,Vinod Thiagarajan,Sales,Sales Executive,G4,9243.2,EMP0010,5.9
+EMP0293,Lavanya Babu,Sales,Sales Manager,G5,14128.02,EMP0004,10.4
+EMP0294,Priya Kumar,Finance,Finance Manager,G4,8584.52,EMP0006,1.6
+EMP0295,Deepa Devi,Operations,Operations Manager,G3,6145.4,EMP0003,2.9
+EMP0296,Teh Wei Ming,Marketing,Marketing Analyst,G5,12915.74,EMP0002,13.5
+EMP0297,Loh Beng Huat,Sales,Sales Executive,G5,12077.12,EMP0010,1.3
+EMP0298,Priya Kumar,People & Culture,HR Manager,G3,5791.9,EMP0001,11.3
+EMP0299,Zulkifli Hidayah,Sales,Senior Sales Executive,G5,10318.8,EMP0001,14.1
+EMP0300,Arun Selvam,Finance,Senior Financial Analyst,G4,7539.94,EMP0003,11.6
+EMP0301,Arun Subramaniam,People & Culture,Senior HR Analyst,G4,9608.86,EMP0007,5.9
+EMP0302,Ramesh Rajan,Operations,Operations Analyst,G5,14301.43,EMP0002,3.1
+EMP0303,Loh Pei Sze,Technology,Tech Lead,G3,6669.64,EMP0001,14.7
+EMP0304,Wong Boon Keat,Operations,Senior Analyst,G5,11896.38,EMP0004,4.1
+EMP0305,Siti Rahayu,Technology,Tech Lead,G3,5064.43,EMP0007,9.4
+EMP0306,Siti Yusof,Finance,Financial Analyst,G5,10167.88,EMP0010,10.2
+EMP0307,Mohammad Ibrahim,Finance,Senior Financial Analyst,G4,7703.02,EMP0004,11.4
+EMP0308,Lavanya Krishnan,People & Culture,HR Analyst,G5,12880.55,EMP0010,9.2
+EMP0309,Ng Wei Ming,Technology,Senior Engineer,G3,6971.39,EMP0009,3.7
+EMP0310,Farah Anwar,Operations,Operations Manager,G5,14557.89,EMP0007,8.6
+EMP0311,Goh Chee Keong,Marketing,Senior Marketing Analyst,G5,11593.67,EMP0007,6.4
+EMP0312,Shahrul Hidayah,Operations,Senior Analyst,G3,6698.68,EMP0005,12.9
+EMP0313,Lee Boon Keat,Finance,Finance Manager,G4,9903.36,EMP0009,8.2
+EMP0314,Azman Yusof,Technology,Senior Engineer,G5,10395.35,EMP0008,12.8
+EMP0315,Siti Nizam,Technology,Software Engineer,G4,8131.5,EMP0010,9.2
+EMP0316,Ng Jia Wen,Operations,Operations Manager,G5,12794.25,EMP0008,3.5
+EMP0317,Koh Sock Huang,Finance,Financial Analyst,G3,6924.16,EMP0002,11.3
+EMP0318,Goh Hui Shan,Marketing,Marketing Manager,G5,11022.57,EMP0004,8.5
+EMP0319,Yap Mei Ling,Operations,Operations Manager,G4,7925.27,EMP0006,7.9
+EMP0320,Rozita Mardhiah,Marketing,Senior Marketing Analyst,G4,9742.99,EMP0006,5.0
+EMP0321,Meena Selvam,Technology,Tech Lead,G3,5032.44,EMP0009,14.1
+EMP0322,Nur Ibrahim,People & Culture,HR Analyst,G3,5659.73,EMP0007,8.8
+EMP0323,Meena Murugesh,Marketing,Marketing Manager,G4,7771.98,EMP0008,14.5
+EMP0324,Deepa Pillai,Sales,Sales Executive,G5,13974.88,EMP0003,2.5
+EMP0325,Rajesh Babu,Operations,Operations Manager,G3,6047.89,EMP0002,14.2
+EMP0326,Ahmad Rahayu,Finance,Senior Financial Analyst,G3,6685.09,EMP0004,1.5
+EMP0327,Deepa Kumar,Operations,Senior Analyst,G4,7181.35,EMP0010,13.7
+EMP0328,Ong Boon Keat,Finance,Finance Manager,G5,12056.69,EMP0001,8.2
+EMP0329,Azman Hafiz,Finance,Finance Manager,G5,13370.16,EMP0003,2.1
+EMP0330,Tan Siew Yin,Technology,Software Engineer,G5,12632.28,EMP0006,4.4
+EMP0331,Khairul Mardhiah,Sales,Senior Sales Executive,G5,11216.04,EMP0004,4.8
+EMP0332,Khairul Farid,Marketing,Marketing Analyst,G3,5810.56,EMP0007,8.5
+EMP0333,Cheah Sheau Tyng,Marketing,Marketing Analyst,G3,5999.72,EMP0007,9.9
+EMP0334,Zulkifli Ain,Finance,Finance Manager,G3,5459.53,EMP0010,7.4
+EMP0335,Lim Sock Huang,Marketing,Senior Marketing Analyst,G5,12817.55,EMP0001,3.1
+EMP0336,Kavitha Gopal,Operations,Operations Analyst,G5,14104.51,EMP0002,4.8
+EMP0337,Meena Devi,Sales,Sales Manager,G5,11658.65,EMP0003,12.0
+EMP0338,Farah Hashim,Operations,Operations Manager,G4,7161.09,EMP0007,3.9
+EMP0339,Teh Hui Shan,Operations,Operations Manager,G4,9906.76,EMP0006,0.9
+EMP0340,Shanthi Prasad,Sales,Sales Executive,G4,8659.11,EMP0007,6.8
+EMP0341,Abdul Hafiz,Sales,Sales Executive,G5,11476.9,EMP0004,10.8
+EMP0342,Nurul Farid,Sales,Sales Manager,G5,10771.38,EMP0007,5.1
+EMP0343,Mohd Hidayah,People & Culture,Senior HR Analyst,G4,9284.04,EMP0002,2.4
+EMP0344,Priya Gopal,Operations,Operations Manager,G5,12040.22,EMP0001,1.8
+EMP0345,Norhaslinda Ismail,Operations,Senior Analyst,G4,7037.02,EMP0007,6.1
+EMP0346,Ng Boon Keat,Operations,Operations Analyst,G5,12605.52,EMP0007,3.0
+EMP0347,Teh Mei Ling,Sales,Sales Executive,G3,5334.41,EMP0005,6.6
+EMP0348,Nur Ain,People & Culture,Senior HR Analyst,G3,6441.8,EMP0008,9.1
+EMP0349,Teh Sheau Tyng,Technology,Senior Engineer,G3,6897.65,EMP0006,12.7
+EMP0350,Cheah Pei Sze,People & Culture,Senior HR Analyst,G4,8291.85,EMP0010,2.5
+EMP0351,Chan Pei Sze,Technology,Senior Engineer,G4,7532.91,EMP0007,14.5
+EMP0352,Chong Mei Ling,Marketing,Senior Marketing Analyst,G5,13909.87,EMP0006,6.0
+EMP0353,Rajesh Sundaram,Operations,Operations Analyst,G5,14986.32,EMP0003,10.4
+EMP0354,Ainul Mardhiah,Sales,Sales Manager,G3,5876.91,EMP0005,12.6
+EMP0355,Suresh Sundaram,Sales,Sales Manager,G4,7417.54,EMP0005,4.0
+EMP0356,Ong Teck Soon,Sales,Senior Sales Executive,G3,5898.13,EMP0010,7.4
+EMP0357,Shanthi Prasad,Marketing,Senior Marketing Analyst,G5,10183.83,EMP0006,10.7
+EMP0358,Rajesh Gopal,Finance,Financial Analyst,G3,6315.2,EMP0006,2.9
+EMP0359,Tan Wei Ming,Marketing,Marketing Manager,G5,11998.09,EMP0006,14.5
+EMP0360,Shanthi Nair,Finance,Senior Financial Analyst,G3,6021.35,EMP0009,8.6
+EMP0361,Farah Farid,Sales,Senior Sales Executive,G4,8389.19,EMP0010,10.5
+EMP0362,Suresh Krishnan,Sales,Sales Executive,G4,8247.93,EMP0002,2.2
+EMP0363,Tan Hui Shan,People & Culture,Senior HR Analyst,G4,9352.81,EMP0009,7.5
+EMP0364,Priya Kumar,Marketing,Marketing Manager,G4,7956.73,EMP0005,1.1
+EMP0365,Kavitha Rajan,People & Culture,HR Manager,G3,6354.28,EMP0003,14.0
+EMP0366,Shahrul Rizal,Technology,Tech Lead,G3,5661.98,EMP0007,14.4
+EMP0367,Shanthi Thiagarajan,Marketing,Marketing Analyst,G3,6280.96,EMP0007,6.2
+EMP0368,Abdul Nizam,Technology,Senior Engineer,G5,12147.76,EMP0001,10.7
+EMP0369,Lee Hui Shan,Marketing,Marketing Analyst,G5,10508.76,EMP0009,3.2
+EMP0370,Cheah Kah Wai,Finance,Senior Financial Analyst,G5,14313.18,EMP0009,14.5
+EMP0371,Suresh Subramaniam,Operations,Senior Analyst,G5,10571.16,EMP0006,12.8
+EMP0372,Farah Ain,Marketing,Marketing Manager,G4,9756.05,EMP0010,1.7
+EMP0373,Cheah Chee Keong,Technology,Senior Engineer,G3,5366.09,EMP0003,7.9
+EMP0374,Kumar Pillai,Operations,Senior Analyst,G4,7557.26,EMP0009,10.6
+EMP0375,Cheah Wei Ming,Operations,Operations Analyst,G4,7866.5,EMP0003,5.1
+EMP0376,Arun Murugesh,People & Culture,HR Analyst,G4,7409.6,EMP0007,14.5
+EMP0377,Rozita Farid,Sales,Sales Manager,G4,8246.89,EMP0008,7.6
+EMP0378,Cheah Pei Sze,Technology,Senior Engineer,G3,5549.71,EMP0009,4.7
+EMP0379,Lavanya Krishnan,Sales,Sales Manager,G5,10566.05,EMP0002,4.4
+EMP0380,Norhaslinda Mardhiah,Operations,Operations Analyst,G5,12206.83,EMP0004,14.9
+EMP0381,Foo Sheau Tyng,Marketing,Marketing Analyst,G4,9624.43,EMP0001,7.0
+EMP0382,Shanthi Sundaram,Finance,Senior Financial Analyst,G3,6551.26,EMP0004,3.5
+EMP0383,Ainul Rahayu,People & Culture,HR Manager,G5,13163.85,EMP0003,9.4
+EMP0384,Chan Boon Keat,Finance,Finance Manager,G4,8596.84,EMP0010,8.3
+EMP0385,Lavanya Devi,People & Culture,HR Manager,G4,9857.19,EMP0009,14.8
+EMP0386,Siti Hafiz,Technology,Senior Engineer,G3,6984.97,EMP0003,10.7
+EMP0387,Arun Das,Marketing,Senior Marketing Analyst,G3,6522.95,EMP0007,7.6
+EMP0388,Mohan Sundaram,Marketing,Senior Marketing Analyst,G4,8355.98,EMP0002,6.3
+EMP0389,Priya Sundaram,People & Culture,Senior HR Analyst,G4,7981.87,EMP0001,13.1
+EMP0390,Lee Kah Wai,Sales,Sales Manager,G5,13486.44,EMP0002,12.0
+EMP0391,Suresh Gopal,Technology,Senior Engineer,G4,7968.6,EMP0005,5.4
+EMP0392,Lim Mei Ling,Sales,Senior Sales Executive,G5,13811.27,EMP0001,1.9
+EMP0393,Kumar Pillai,Technology,Senior Engineer,G4,7002.03,EMP0007,3.4
+EMP0394,Ng Mei Ling,Marketing,Senior Marketing Analyst,G3,6748.85,EMP0005,1.9
+EMP0395,Meena Babu,People & Culture,HR Manager,G5,10827.63,EMP0007,9.6
+EMP0396,Tan Chee Keong,Technology,Senior Engineer,G5,10456.0,EMP0002,0.5
+EMP0397,Foo Mei Ling,Operations,Operations Analyst,G5,13399.91,EMP0001,0.6
+EMP0398,Ganesh Devi,Sales,Sales Manager,G3,5955.4,EMP0004,6.1
+EMP0399,Khairul Anwar,Finance,Senior Financial Analyst,G4,9642.97,EMP0003,6.0
+EMP0400,Chong Pei Sze,Technology,Software Engineer,G5,12816.46,EMP0010,9.9
+EMP0401,Foo Sock Huang,Technology,Tech Lead,G5,10756.87,EMP0007,9.4
+EMP0402,Goh Siew Yin,Finance,Financial Analyst,G3,6504.89,EMP0010,11.1
+EMP0403,Meena Gopal,Technology,Software Engineer,G4,8933.86,EMP0004,8.5
+EMP0404,Vinod Nair,People & Culture,HR Manager,G3,6695.78,EMP0005,3.5
+EMP0405,Siti Hidayah,Marketing,Senior Marketing Analyst,G4,8938.51,EMP0004,7.7
+EMP0406,Wong Kah Wai,Marketing,Marketing Manager,G3,6056.57,EMP0001,14.8
+EMP0407,Ahmad Hashim,Operations,Senior Analyst,G4,8639.07,EMP0003,11.6
+EMP0408,Ong Boon Keat,Finance,Financial Analyst,G4,7647.23,EMP0001,14.3
+EMP0409,Khairul Ibrahim,Marketing,Marketing Manager,G5,13835.55,EMP0007,10.7
+EMP0410,Shahrul Hafiz,Operations,Operations Manager,G3,5554.94,EMP0005,1.6
+EMP0411,Chan Sheau Tyng,Operations,Senior Analyst,G4,8759.31,EMP0002,5.0
+EMP0412,Shanthi Kumar,Technology,Software Engineer,G3,5172.43,EMP0007,2.2
+EMP0413,Suresh Sundaram,People & Culture,HR Manager,G5,13290.26,EMP0003,2.2
+EMP0414,Mohan Pillai,Finance,Financial Analyst,G4,9859.05,EMP0009,8.0
+EMP0415,Shahrul Ismail,People & Culture,HR Analyst,G5,13905.62,EMP0005,11.1
+EMP0416,Arun Devi,Finance,Senior Financial Analyst,G4,7815.94,EMP0002,4.3
+EMP0417,Farah Hafiz,Sales,Senior Sales Executive,G5,11800.62,EMP0008,13.0
+EMP0418,Rajesh Kumar,People & Culture,HR Analyst,G5,13370.6,EMP0002,3.8
+EMP0419,Zulkifli Mardhiah,Finance,Financial Analyst,G3,5943.53,EMP0007,13.8
+EMP0420,Mohd Ismail,Finance,Finance Manager,G5,13703.33,EMP0007,3.8
+EMP0421,Arun Thiagarajan,Marketing,Senior Marketing Analyst,G4,9477.99,EMP0010,5.9
+EMP0422,Zulkifli Hidayah,Finance,Financial Analyst,G3,6608.68,EMP0001,14.3
+EMP0423,Abdul Hashim,People & Culture,Senior HR Analyst,G4,7259.16,EMP0008,0.6
+EMP0424,Teh Beng Huat,People & Culture,HR Manager,G5,11212.92,EMP0006,9.1
+EMP0425,Lim Sock Huang,Technology,Tech Lead,G5,13802.41,EMP0004,2.7
+EMP0426,Shahrul Anwar,Operations,Senior Analyst,G5,14197.87,EMP0001,14.3
+EMP0427,Mohd Hidayah,Sales,Sales Manager,G5,11537.55,EMP0004,8.2
+EMP0428,Ramesh Sundaram,Finance,Financial Analyst,G5,11399.13,EMP0001,13.9
+EMP0429,Lavanya Selvam,People & Culture,Senior HR Analyst,G5,10424.51,EMP0002,7.8
+EMP0430,Foo Siew Yin,Finance,Finance Manager,G5,10311.41,EMP0003,3.9
+EMP0431,Siti Hafiz,Sales,Sales Manager,G5,11631.26,EMP0008,4.4
+EMP0432,Tan Teck Soon,Operations,Operations Analyst,G3,5211.32,EMP0008,7.3
+EMP0433,Mohammad Nizam,People & Culture,HR Analyst,G4,7924.92,EMP0005,12.9
+EMP0434,Wong Mei Ling,Marketing,Senior Marketing Analyst,G5,13484.39,EMP0001,3.6
+EMP0435,Foo Chee Keong,Marketing,Marketing Analyst,G4,8188.73,EMP0001,10.3
+EMP0436,Tan Beng Huat,Finance,Senior Financial Analyst,G4,8667.86,EMP0009,4.1
+EMP0437,Chong Weng Fatt,Technology,Software Engineer,G3,5123.34,EMP0004,2.4
+EMP0438,Ahmad Ain,Marketing,Marketing Manager,G3,6164.65,EMP0005,13.8
+EMP0439,Tan Wei Ming,Technology,Tech Lead,G4,9427.9,EMP0002,13.6
+EMP0440,Yap Wei Ming,Sales,Sales Executive,G3,6848.26,EMP0007,12.4
+EMP0441,Ng Hui Shan,Sales,Sales Manager,G4,7518.42,EMP0004,13.7
+EMP0442,Goh Jia Wen,Technology,Software Engineer,G5,13095.88,EMP0004,9.9
+EMP0443,Khairul Ismail,Operations,Senior Analyst,G3,5175.44,EMP0007,2.5
+EMP0444,Teh Pei Sze,Operations,Operations Analyst,G5,14970.44,EMP0009,12.0
+EMP0445,Anitha Selvam,People & Culture,Senior HR Analyst,G5,13907.18,EMP0006,13.7
+EMP0446,Lim Beng Huat,People & Culture,HR Analyst,G3,5637.76,EMP0004,0.9
+EMP0447,Siti Anwar,Sales,Sales Manager,G4,9300.53,EMP0004,14.6
+EMP0448,Rozita Mardhiah,Technology,Senior Engineer,G5,14081.43,EMP0001,11.6
+EMP0449,Meena Krishnan,Sales,Senior Sales Executive,G3,5352.2,EMP0010,5.1
+EMP0450,Kavitha Subramaniam,Operations,Operations Analyst,G5,13502.8,EMP0010,8.7
+EMP0451,Rozita Rahayu,Sales,Sales Manager,G4,7526.67,EMP0001,1.8
+EMP0452,Farah Yusof,Finance,Finance Manager,G4,7002.05,EMP0010,3.4
+EMP0453,Shahrul Ain,Technology,Senior Engineer,G3,5043.83,EMP0010,10.7
+EMP0454,Ng Siew Yin,Operations,Senior Analyst,G3,5747.18,EMP0007,9.0
+EMP0455,Norhaslinda Ibrahim,Technology,Software Engineer,G5,14743.47,EMP0008,9.9
+EMP0456,Ng Pei Sze,Marketing,Marketing Manager,G4,7669.71,EMP0010,12.3
+EMP0457,Ramesh Subramaniam,Marketing,Senior Marketing Analyst,G3,5355.42,EMP0001,14.3
+EMP0458,Priya Thiagarajan,Operations,Operations Analyst,G3,6204.78,EMP0010,3.7
+EMP0459,Wong Weng Fatt,Sales,Sales Executive,G4,9236.03,EMP0004,5.5
+EMP0460,Lee Sock Huang,Finance,Finance Manager,G5,13195.51,EMP0006,7.0
+EMP0461,Mohd Hidayah,Marketing,Marketing Analyst,G4,7769.97,EMP0002,10.9
+EMP0462,Ong Kah Wai,Marketing,Senior Marketing Analyst,G3,6769.1,EMP0008,13.3
+EMP0463,Shahrul Mardhiah,Finance,Senior Financial Analyst,G5,13254.85,EMP0004,2.9
+EMP0464,Zulkifli Rizal,Finance,Senior Financial Analyst,G3,5637.43,EMP0002,1.6
+EMP0465,Kumar Murugesh,Technology,Tech Lead,G3,6094.09,EMP0002,5.4
+EMP0466,Wong Wei Ming,Marketing,Marketing Analyst,G4,9827.33,EMP0003,9.3
+EMP0467,Kumar Sundaram,Finance,Senior Financial Analyst,G3,6948.8,EMP0007,10.6
+EMP0468,Cheah Teck Soon,Operations,Senior Analyst,G5,11407.62,EMP0004,1.9
+EMP0469,Arun Gopal,Sales,Sales Executive,G3,5721.66,EMP0007,1.8
+EMP0470,Nur Mardhiah,Sales,Sales Executive,G3,5051.47,EMP0003,9.8
+EMP0471,Ramesh Pillai,Finance,Senior Financial Analyst,G4,8412.83,EMP0005,1.8
+EMP0472,Ng Sock Huang,People & Culture,Senior HR Analyst,G4,7559.75,EMP0001,4.3
+EMP0473,Teh Teck Soon,People & Culture,HR Manager,G3,5302.26,EMP0002,1.7
+EMP0474,Ong Weng Fatt,Sales,Sales Manager,G3,6107.2,EMP0007,12.4
+EMP0475,Rajesh Rajan,Sales,Sales Manager,G3,5952.52,EMP0002,6.2
+EMP0476,Wong Chee Keong,Operations,Operations Manager,G5,13387.67,EMP0010,2.6
+EMP0477,Lee Sheau Tyng,Technology,Software Engineer,G3,5085.35,EMP0002,14.8
+EMP0478,Ramesh Rajan,Marketing,Marketing Analyst,G5,11289.43,EMP0002,1.8
+EMP0479,Shanthi Rajan,People & Culture,Senior HR Analyst,G5,12290.79,EMP0001,11.9
+EMP0480,Zulkifli Ain,Sales,Sales Executive,G4,7448.93,EMP0010,9.0
+EMP0481,Goh Weng Fatt,Operations,Operations Analyst,G4,9602.43,EMP0006,13.2
+EMP0482,Rozita Hashim,Sales,Sales Manager,G5,12365.23,EMP0003,4.5
+EMP0483,Norhaslinda Hidayah,Marketing,Marketing Manager,G4,7116.35,EMP0006,10.5
+EMP0484,Foo Pei Sze,People & Culture,Senior HR Analyst,G3,5675.73,EMP0005,5.0
+EMP0485,Ng Pei Sze,Marketing,Marketing Analyst,G3,5268.77,EMP0008,11.7
+EMP0486,Chan Hui Shan,Sales,Sales Manager,G5,10446.43,EMP0008,3.6
+EMP0487,Vinod Selvam,Operations,Senior Analyst,G3,6030.54,EMP0003,1.5
+EMP0488,Ainul Farid,Technology,Tech Lead,G5,10144.74,EMP0004,13.2
+EMP0489,Chong Sheau Tyng,Technology,Software Engineer,G4,7151.68,EMP0006,10.7
+EMP0490,Farah Hidayah,Sales,Sales Manager,G4,8906.23,EMP0002,10.4
+EMP0491,Chong Chee Keong,Operations,Senior Analyst,G3,6921.04,EMP0008,9.0
+EMP0492,Ainul Hashim,People & Culture,HR Manager,G5,10451.96,EMP0001,6.1
+EMP0493,Ong Wei Ming,Technology,Software Engineer,G5,11125.56,EMP0004,4.4
+EMP0494,Siti Rahman,Marketing,Marketing Analyst,G4,9734.55,EMP0003,9.2
+EMP0495,Foo Siew Yin,Operations,Senior Analyst,G5,14835.12,EMP0005,6.6
+EMP0496,Cheah Mei Ling,Sales,Senior Sales Executive,G3,5933.4,EMP0009,12.5
+EMP0497,Shanthi Das,Finance,Finance Manager,G5,14832.43,EMP0006,8.6
+EMP0498,Anitha Subramaniam,People & Culture,HR Manager,G3,5963.48,EMP0006,14.8
+EMP0499,Ganesh Nair,People & Culture,Senior HR Analyst,G5,13555.47,EMP0005,3.2
+EMP0500,Deepa Das,Finance,Finance Manager,G4,8981.59,EMP0003,11.0
+EMP0501,Lavanya Nair,People & Culture,Senior HR Analyst,G4,8164.82,EMP0001,9.0
+EMP0502,Koh Weng Fatt,People & Culture,HR Manager,G5,11111.82,EMP0009,9.8
+EMP0503,Nur Hafiz,People & Culture,HR Manager,G4,9536.26,EMP0009,3.1
+EMP0504,Loh Mei Ling,Marketing,Senior Marketing Analyst,G5,14041.72,EMP0003,14.2
+EMP0505,Chong Boon Keat,Technology,Senior Engineer,G3,6488.42,EMP0005,6.6
+EMP0506,Shanthi Gopal,Operations,Senior Analyst,G4,9553.64,EMP0008,1.3
+EMP0507,Ramesh Rajan,Operations,Operations Analyst,G4,9668.28,EMP0009,2.2
+EMP0508,Farah Rizal,People & Culture,Senior HR Analyst,G3,6741.7,EMP0003,2.5
+EMP0509,Chong Weng Fatt,Operations,Senior Analyst,G3,5632.77,EMP0003,11.8
+EMP0510,Rozita Nizam,Technology,Senior Engineer,G5,10290.07,EMP0008,4.5
+EMP0511,Goh Hui Shan,Technology,Senior Engineer,G3,5258.81,EMP0007,9.7
+EMP0512,Teh Sheau Tyng,Sales,Sales Executive,G3,6067.57,EMP0006,14.3
+EMP0513,Ng Chee Keong,Operations,Operations Analyst,G3,6353.5,EMP0004,3.8
+EMP0514,Abdul Rahman,Finance,Senior Financial Analyst,G5,12943.35,EMP0003,1.4
+EMP0515,Suresh Krishnan,Sales,Sales Manager,G5,12981.85,EMP0006,6.8
+EMP0516,Norhaslinda Hafiz,Sales,Senior Sales Executive,G3,5329.77,EMP0007,0.8
+EMP0517,Arun Babu,Technology,Tech Lead,G3,6179.39,EMP0003,2.3
+EMP0518,Rajesh Prasad,Finance,Senior Financial Analyst,G5,11278.95,EMP0009,9.5
+EMP0519,Tan Teck Soon,Finance,Finance Manager,G3,5096.47,EMP0002,6.5
+EMP0520,Priya Prasad,People & Culture,Senior HR Analyst,G5,10765.64,EMP0001,4.9
+EMP0521,Azman Yusof,Operations,Senior Analyst,G5,13028.17,EMP0003,6.6
+EMP0522,Kavitha Babu,Operations,Operations Analyst,G4,7342.04,EMP0002,7.7
+EMP0523,Azman Hidayah,People & Culture,HR Manager,G3,5715.84,EMP0007,4.8
+EMP0524,Zulkifli Ain,Technology,Tech Lead,G4,7991.81,EMP0001,0.7
+EMP0525,Norhaslinda Yusof,Operations,Operations Manager,G4,7447.43,EMP0002,11.8
+EMP0526,Nurul Mardhiah,Finance,Senior Financial Analyst,G5,11155.8,EMP0005,4.3
+EMP0527,Nurul Mardhiah,Technology,Software Engineer,G4,8080.64,EMP0006,6.7
+EMP0528,Cheah Boon Keat,Finance,Financial Analyst,G3,6326.71,EMP0003,5.3
+EMP0529,Yap Boon Keat,Marketing,Marketing Analyst,G4,9444.89,EMP0003,2.2
+EMP0530,Meena Kumar,Sales,Sales Manager,G4,9399.7,EMP0003,2.1
+EMP0531,Deepa Pillai,Technology,Software Engineer,G4,9733.68,EMP0008,12.1
+EMP0532,Tan Jia Wen,Operations,Senior Analyst,G4,8834.08,EMP0003,7.5
+EMP0533,Vinod Babu,Sales,Senior Sales Executive,G3,5126.67,EMP0006,0.7
+EMP0534,Meena Gopal,Marketing,Marketing Manager,G5,12825.06,EMP0006,8.0
+EMP0535,Arun Selvam,Finance,Senior Financial Analyst,G5,13633.26,EMP0008,5.5
+EMP0536,Foo Hui Shan,Technology,Tech Lead,G5,10272.83,EMP0003,7.8
+EMP0537,Azman Rahayu,Technology,Software Engineer,G4,7961.9,EMP0006,14.6
+EMP0538,Teh Li Ping,Operations,Operations Manager,G4,8209.83,EMP0004,1.6
+EMP0539,Arun Kumar,Sales,Sales Executive,G4,8341.2,EMP0002,14.7
+EMP0540,Shahrul Hashim,Finance,Senior Financial Analyst,G4,7107.5,EMP0009,0.5
+EMP0541,Deepa Krishnan,Operations,Operations Manager,G4,9670.33,EMP0009,3.5
+EMP0542,Shanthi Murugesh,People & Culture,HR Analyst,G3,6688.63,EMP0006,8.6
+EMP0543,Kavitha Kumar,Marketing,Marketing Manager,G4,9147.74,EMP0002,1.9
+EMP0544,Chan Mei Ling,People & Culture,Senior HR Analyst,G5,14822.17,EMP0005,8.4
+EMP0545,Kavitha Nair,Finance,Financial Analyst,G4,7421.35,EMP0007,2.1
+EMP0546,Shahrul Rizal,Finance,Senior Financial Analyst,G3,5914.09,EMP0004,10.9
+EMP0547,Vinod Pillai,Finance,Finance Manager,G5,12944.06,EMP0008,7.1
+EMP0548,Deepa Thiagarajan,Sales,Sales Executive,G5,13681.07,EMP0009,14.1
+EMP0549,Shanthi Gopal,Operations,Operations Analyst,G5,12892.77,EMP0003,2.0
+EMP0550,Abdul Rizal,People & Culture,HR Manager,G4,8255.99,EMP0010,13.8
+EMP0551,Kumar Sundaram,People & Culture,Senior HR Analyst,G4,9414.39,EMP0003,6.5
+EMP0552,Arun Nair,Operations,Senior Analyst,G5,12739.03,EMP0006,10.8
+EMP0553,Norhaslinda Anwar,Technology,Software Engineer,G5,13571.92,EMP0006,13.9
+EMP0554,Ong Hui Shan,Technology,Tech Lead,G5,13471.56,EMP0006,10.8
+EMP0555,Teh Wei Ming,Operations,Operations Manager,G5,13550.62,EMP0009,4.6
+EMP0556,Abdul Nizam,Operations,Operations Analyst,G3,5761.74,EMP0001,10.2
+EMP0557,Lee Beng Huat,Technology,Senior Engineer,G5,11252.81,EMP0001,10.5
+EMP0558,Meena Rajan,Operations,Operations Analyst,G4,9442.08,EMP0002,9.4
+EMP0559,Mohan Sundaram,Technology,Tech Lead,G5,12806.35,EMP0004,7.9
+EMP0560,Ahmad Yusof,Marketing,Marketing Analyst,G4,8162.66,EMP0006,14.5
+EMP0561,Meena Sundaram,People & Culture,HR Analyst,G5,14344.25,EMP0008,12.5
+EMP0562,Kavitha Das,Marketing,Senior Marketing Analyst,G5,12733.08,EMP0010,3.3
+EMP0563,Mohd Farid,Sales,Sales Executive,G5,10372.34,EMP0003,11.2
+EMP0564,Lim Siew Yin,Sales,Senior Sales Executive,G5,11321.2,EMP0003,9.0
+EMP0565,Shanthi Subramaniam,Sales,Sales Manager,G3,5079.88,EMP0006,9.2
+EMP0566,Anitha Rajan,Marketing,Senior Marketing Analyst,G4,9369.72,EMP0009,5.7
+EMP0567,Vinod Selvam,Technology,Software Engineer,G5,10340.88,EMP0009,2.8
+EMP0568,Lee Beng Huat,Finance,Senior Financial Analyst,G3,6766.79,EMP0006,5.3
+EMP0569,Yap Sock Huang,Operations,Operations Manager,G4,9989.89,EMP0001,2.2
+EMP0570,Goh Jia Wen,Marketing,Marketing Manager,G5,11219.14,EMP0001,10.4
+EMP0571,Lavanya Babu,Finance,Senior Financial Analyst,G4,8620.71,EMP0005,0.9
+EMP0572,Kavitha Krishnan,People & Culture,HR Manager,G5,12227.78,EMP0001,4.8
+EMP0573,Priya Nair,Operations,Operations Analyst,G3,5334.79,EMP0009,8.2
+EMP0574,Azman Mardhiah,Marketing,Marketing Manager,G3,6729.9,EMP0007,12.6
+EMP0575,Ahmad Hidayah,Marketing,Marketing Manager,G4,8939.68,EMP0002,11.3
+EMP0576,Ong Mei Ling,Marketing,Senior Marketing Analyst,G3,5175.04,EMP0001,3.1
+EMP0577,Chong Wei Ming,Operations,Operations Analyst,G4,8222.9,EMP0008,9.6
+EMP0578,Shanthi Kumar,Sales,Sales Manager,G3,6069.67,EMP0010,1.4
+EMP0579,Mohan Gopal,Marketing,Marketing Analyst,G4,9784.14,EMP0002,4.7
+EMP0580,Kavitha Pillai,Finance,Senior Financial Analyst,G4,8144.24,EMP0001,7.4
+EMP0581,Arun Krishnan,Marketing,Senior Marketing Analyst,G5,11474.89,EMP0003,4.8
+EMP0582,Ramesh Rajan,Finance,Finance Manager,G5,10706.87,EMP0001,0.6
+EMP0583,Lavanya Rajan,Operations,Operations Analyst,G4,7630.16,EMP0006,3.6
+EMP0584,Khairul Nizam,Technology,Software Engineer,G3,5441.58,EMP0005,3.3
+EMP0585,Priya Das,Operations,Operations Analyst,G5,12306.33,EMP0009,1.6
+EMP0586,Arun Nair,Finance,Financial Analyst,G5,12902.98,EMP0006,5.7
+EMP0587,Chong Li Ping,Finance,Senior Financial Analyst,G5,10349.04,EMP0004,5.1
+EMP0588,Goh Chee Keong,Marketing,Senior Marketing Analyst,G5,12920.85,EMP0010,8.7
+EMP0589,Wong Weng Fatt,Finance,Senior Financial Analyst,G3,6571.32,EMP0007,4.5
+EMP0590,Ong Mei Ling,Marketing,Senior Marketing Analyst,G4,8388.55,EMP0006,11.7
+EMP0591,Zulkifli Ibrahim,Technology,Tech Lead,G5,10409.87,EMP0005,13.0
+EMP0592,Ainul Ibrahim,Technology,Senior Engineer,G5,14431.68,EMP0002,11.0
+EMP0593,Azman Rahman,Marketing,Marketing Analyst,G5,12894.5,EMP0010,3.6
+EMP0594,Zulkifli Nizam,Operations,Operations Manager,G4,8961.72,EMP0003,5.8
+EMP0595,Chong Teck Soon,Operations,Operations Manager,G4,7401.64,EMP0009,7.9
+EMP0596,Suresh Murugesh,Finance,Finance Manager,G3,6695.96,EMP0010,10.4
+EMP0597,Chong Wei Ming,Technology,Software Engineer,G5,14743.56,EMP0003,11.2
+EMP0598,Kavitha Rajan,Technology,Senior Engineer,G3,5125.72,EMP0006,3.9
+EMP0599,Anitha Devi,People & Culture,Senior HR Analyst,G4,9753.71,EMP0001,1.1
+EMP0600,Suresh Selvam,Marketing,Marketing Manager,G5,14148.24,EMP0005,8.9
+EMP0601,Koh Sock Huang,Marketing,Senior Marketing Analyst,G4,8763.04,EMP0002,8.0
+EMP0602,Koh Li Ping,Operations,Senior Analyst,G4,9451.71,EMP0006,7.6
+EMP0603,Mohan Nair,Finance,Finance Manager,G3,5879.8,EMP0004,1.6
+EMP0604,Teh Siew Yin,Technology,Software Engineer,G3,5724.45,EMP0002,10.1
+EMP0605,Khairul Mardhiah,Marketing,Marketing Analyst,G4,9025.69,EMP0008,3.6
+EMP0606,Khairul Ibrahim,Sales,Sales Executive,G3,5086.29,EMP0010,9.1
+EMP0607,Ramesh Gopal,Finance,Finance Manager,G3,5111.82,EMP0005,13.9
+EMP0608,Nur Hashim,Operations,Operations Manager,G3,6757.02,EMP0005,14.2
+EMP0609,Lavanya Babu,Sales,Senior Sales Executive,G3,5438.73,EMP0007,9.2
+EMP0610,Koh Hui Shan,Technology,Tech Lead,G5,12554.02,EMP0003,11.0
+EMP0611,Siti Ibrahim,Operations,Operations Manager,G3,5459.63,EMP0007,2.4
+EMP0612,Koh Li Ping,Operations,Operations Manager,G4,9479.54,EMP0010,1.9
+EMP0613,Suresh Thiagarajan,Operations,Operations Analyst,G5,12516.65,EMP0002,1.9
+EMP0614,Foo Wei Ming,Operations,Operations Manager,G3,6793.94,EMP0007,8.1
+EMP0615,Chong Li Ping,Marketing,Marketing Manager,G4,7688.46,EMP0008,11.9
+EMP0616,Zulkifli Mardhiah,Marketing,Marketing Manager,G5,10488.58,EMP0003,4.2
+EMP0617,Norhaslinda Yusof,Finance,Senior Financial Analyst,G5,14383.83,EMP0007,4.2
+EMP0618,Norhaslinda Nizam,Finance,Finance Manager,G5,10589.14,EMP0001,5.9
+EMP0619,Ng Sheau Tyng,People & Culture,Senior HR Analyst,G4,7319.75,EMP0007,9.9
+EMP0620,Teh Sock Huang,Operations,Senior Analyst,G5,11828.22,EMP0005,14.9
+EMP0621,Ng Boon Keat,Sales,Sales Manager,G5,12412.34,EMP0006,8.6
+EMP0622,Priya Sundaram,Operations,Senior Analyst,G5,11990.65,EMP0003,12.9
+EMP0623,Teh Siew Yin,Technology,Senior Engineer,G5,14746.23,EMP0002,3.6
+EMP0624,Rajesh Babu,Operations,Operations Manager,G5,13422.82,EMP0001,2.8
+EMP0625,Lee Siew Yin,Finance,Financial Analyst,G4,9777.59,EMP0007,1.8
+EMP0626,Mohan Sundaram,Finance,Finance Manager,G3,6448.99,EMP0007,9.4
+EMP0627,Kumar Babu,Operations,Operations Analyst,G3,6280.58,EMP0008,0.7
+EMP0628,Kavitha Gopal,Operations,Senior Analyst,G3,5067.22,EMP0010,7.9
+EMP0629,Abdul Nizam,Technology,Tech Lead,G3,5719.48,EMP0001,14.6
+EMP0630,Norhaslinda Yusof,Sales,Senior Sales Executive,G5,11975.72,EMP0010,3.4
+EMP0631,Chong Sheau Tyng,Finance,Financial Analyst,G5,11422.47,EMP0009,13.8
+EMP0632,Rajesh Das,People & Culture,HR Analyst,G5,14815.29,EMP0008,14.0
+EMP0633,Tan Beng Huat,Technology,Senior Engineer,G5,10532.32,EMP0002,7.8
+EMP0634,Goh Li Ping,Operations,Senior Analyst,G5,14065.74,EMP0010,4.1
+EMP0635,Lavanya Kumar,Sales,Sales Executive,G4,9883.72,EMP0008,10.4
+EMP0636,Shahrul Nadia,Sales,Sales Executive,G4,7202.66,EMP0004,10.3
+EMP0637,Mohd Anwar,Sales,Senior Sales Executive,G5,12678.26,EMP0005,4.1
+EMP0638,Lee Jia Wen,Marketing,Senior Marketing Analyst,G3,6109.1,EMP0003,7.4
+EMP0639,Siti Yusof,Operations,Senior Analyst,G3,6894.24,EMP0004,7.7
+EMP0640,Wong Beng Huat,Technology,Senior Engineer,G3,5458.42,EMP0004,12.6
+EMP0641,Rajesh Subramaniam,Finance,Financial Analyst,G3,6351.62,EMP0008,9.4
+EMP0642,Wong Beng Huat,Sales,Senior Sales Executive,G5,11577.08,EMP0010,13.1
+EMP0643,Ganesh Selvam,Operations,Senior Analyst,G4,7666.28,EMP0010,2.4
+EMP0644,Nur Ain,Sales,Sales Manager,G3,6004.95,EMP0007,13.0
+EMP0645,Mohd Hashim,Marketing,Marketing Manager,G4,7946.95,EMP0001,0.7
+EMP0646,Lee Boon Keat,Finance,Senior Financial Analyst,G4,8838.33,EMP0005,3.2
+EMP0647,Chan Beng Huat,Sales,Sales Manager,G4,8097.77,EMP0008,6.6
+EMP0648,Arun Nair,People & Culture,Senior HR Analyst,G4,7838.89,EMP0003,8.8
+EMP0649,Lee Chee Keong,Finance,Finance Manager,G4,9412.26,EMP0009,6.8
+EMP0650,Zulkifli Mardhiah,Marketing,Marketing Analyst,G4,9417.01,EMP0003,6.6
+EMP0651,Lavanya Gopal,Marketing,Marketing Manager,G5,13602.8,EMP0008,4.9
+EMP0652,Yap Sheau Tyng,Finance,Senior Financial Analyst,G3,6381.09,EMP0001,3.6
+EMP0653,Vinod Thiagarajan,Marketing,Marketing Analyst,G4,9233.78,EMP0005,5.7
+EMP0654,Kavitha Gopal,People & Culture,Senior HR Analyst,G3,5823.52,EMP0006,13.1
+EMP0655,Vinod Murugesh,Operations,Operations Manager,G5,12692.19,EMP0005,5.6
+EMP0656,Ainul Hafiz,Marketing,Senior Marketing Analyst,G3,5762.14,EMP0005,7.2
+EMP0657,Nurul Hafiz,Marketing,Senior Marketing Analyst,G4,8893.82,EMP0010,6.4
+EMP0658,Arun Selvam,People & Culture,HR Analyst,G4,7950.63,EMP0005,10.8
+EMP0659,Wong Chee Keong,People & Culture,Senior HR Analyst,G4,9243.69,EMP0009,14.5
+EMP0660,Meena Devi,Finance,Financial Analyst,G5,11173.14,EMP0005,14.1
+EMP0661,Ong Wei Ming,Technology,Software Engineer,G4,7309.03,EMP0002,14.1
+EMP0662,Suresh Devi,Finance,Senior Financial Analyst,G5,13824.98,EMP0002,2.0
+EMP0663,Mohammad Ibrahim,Marketing,Senior Marketing Analyst,G4,7688.07,EMP0005,6.9
+EMP0664,Foo Teck Soon,Technology,Software Engineer,G3,6327.1,EMP0006,13.0
+EMP0665,Deepa Prasad,People & Culture,HR Manager,G4,7405.34,EMP0009,3.1
+EMP0666,Yap Teck Soon,Marketing,Marketing Manager,G5,12174.89,EMP0009,5.0
+EMP0667,Lim Wei Ming,Technology,Software Engineer,G4,7923.6,EMP0007,4.3
+EMP0668,Teh Hui Shan,Operations,Operations Analyst,G4,7860.29,EMP0009,0.6
+EMP0669,Azman Nadia,People & Culture,HR Analyst,G4,9393.89,EMP0010,3.9
+EMP0670,Arun Selvam,Technology,Senior Engineer,G5,12185.53,EMP0004,2.9
+EMP0671,Ganesh Sundaram,Sales,Sales Executive,G4,7237.63,EMP0004,8.0
+EMP0672,Lee Sheau Tyng,Marketing,Senior Marketing Analyst,G4,8945.37,EMP0009,12.2
+EMP0673,Chan Li Ping,Finance,Financial Analyst,G3,5579.19,EMP0008,9.5
+EMP0674,Mohammad Ain,Sales,Sales Executive,G4,7058.19,EMP0001,14.6
+EMP0675,Ahmad Hidayah,People & Culture,Senior HR Analyst,G3,6430.39,EMP0001,3.9
+EMP0676,Chan Beng Huat,Technology,Senior Engineer,G4,7934.73,EMP0008,15.0
+EMP0677,Tan Teck Soon,Finance,Senior Financial Analyst,G3,6687.09,EMP0003,1.3
+EMP0678,Nurul Nizam,Sales,Sales Executive,G3,6791.4,EMP0005,12.4
+EMP0679,Siti Hidayah,Marketing,Marketing Analyst,G4,9313.68,EMP0008,4.1
+EMP0680,Mohan Thiagarajan,Marketing,Marketing Analyst,G5,13330.04,EMP0004,7.4
+EMP0681,Yap Weng Fatt,People & Culture,HR Analyst,G5,13641.19,EMP0009,8.1
+EMP0682,Khairul Rizal,People & Culture,HR Analyst,G4,9662.56,EMP0004,14.6
+EMP0683,Ahmad Farid,People & Culture,HR Analyst,G3,6588.78,EMP0010,2.2
+EMP0684,Siti Hafiz,Operations,Operations Manager,G4,9065.22,EMP0003,5.9
+EMP0685,Suresh Sundaram,Sales,Sales Executive,G5,13093.22,EMP0001,1.4
+EMP0686,Ganesh Krishnan,Operations,Operations Analyst,G3,5975.69,EMP0006,14.7
+EMP0687,Abdul Ismail,Sales,Sales Manager,G3,5042.71,EMP0007,5.7
+EMP0688,Lee Li Ping,Finance,Senior Financial Analyst,G5,12187.5,EMP0005,8.4
+EMP0689,Kumar Subramaniam,Technology,Tech Lead,G4,7971.04,EMP0008,4.5
+EMP0690,Ong Siew Yin,Operations,Operations Analyst,G3,6062.27,EMP0008,4.8
+EMP0691,Lavanya Krishnan,Sales,Sales Executive,G5,12529.79,EMP0003,13.3
+EMP0692,Azman Anwar,Operations,Operations Analyst,G4,9163.01,EMP0009,12.4
+EMP0693,Tan Mei Ling,Sales,Sales Manager,G3,6226.08,EMP0006,6.4
+EMP0694,Siti Ain,Operations,Operations Manager,G3,5087.55,EMP0003,3.1
+EMP0695,Shanthi Sundaram,Sales,Sales Executive,G3,5063.63,EMP0007,10.0
+EMP0696,Zulkifli Ismail,Operations,Senior Analyst,G3,5732.71,EMP0010,10.9
+EMP0697,Rajesh Krishnan,Technology,Tech Lead,G4,9785.21,EMP0002,7.3
+EMP0698,Ong Wei Ming,Operations,Operations Manager,G4,9466.08,EMP0001,12.4
+EMP0699,Nurul Yusof,Marketing,Marketing Analyst,G4,7233.81,EMP0004,14.4
+EMP0700,Arun Pillai,Technology,Tech Lead,G4,7568.38,EMP0009,10.0
+EMP0701,Anitha Prasad,Operations,Operations Manager,G5,12075.92,EMP0002,11.6
+EMP0702,Azman Rizal,Sales,Sales Manager,G5,12135.37,EMP0002,2.9
+EMP0703,Koh Siew Yin,Operations,Senior Analyst,G5,10790.88,EMP0010,6.9
+EMP0704,Cheah Sock Huang,Operations,Senior Analyst,G4,8237.03,EMP0007,12.5
+EMP0705,Chong Hui Shan,Operations,Operations Manager,G3,5750.13,EMP0009,13.9
+EMP0706,Suresh Thiagarajan,Sales,Senior Sales Executive,G3,6452.63,EMP0005,9.1
+EMP0707,Shahrul Mardhiah,People & Culture,HR Analyst,G4,9953.18,EMP0004,12.9
+EMP0708,Nurul Farid,Marketing,Senior Marketing Analyst,G5,12556.36,EMP0010,13.9
+EMP0709,Siti Rahman,Sales,Senior Sales Executive,G3,5276.82,EMP0006,13.4
+EMP0710,Anitha Babu,People & Culture,HR Analyst,G5,11998.99,EMP0004,11.1
+EMP0711,Rozita Anwar,Sales,Sales Executive,G4,9477.12,EMP0010,12.4
+EMP0712,Zulkifli Nizam,People & Culture,HR Analyst,G5,14041.71,EMP0007,1.6
+EMP0713,Norhaslinda Anwar,People & Culture,Senior HR Analyst,G4,8249.57,EMP0002,13.1
+EMP0714,Rajesh Krishnan,Operations,Operations Analyst,G5,13887.09,EMP0007,1.3
+EMP0715,Meena Selvam,Operations,Operations Manager,G3,5653.66,EMP0004,2.7
+EMP0716,Wong Chee Keong,Sales,Sales Manager,G5,12523.65,EMP0004,6.8
+EMP0717,Tan Kah Wai,People & Culture,HR Analyst,G4,8714.32,EMP0001,8.4
+EMP0718,Nur Rizal,Operations,Senior Analyst,G5,10651.88,EMP0003,7.5
+EMP0719,Abdul Nizam,Marketing,Marketing Manager,G3,6122.34,EMP0009,4.1
+EMP0720,Goh Siew Yin,Sales,Senior Sales Executive,G5,14620.69,EMP0002,2.1
+EMP0721,Farah Hashim,People & Culture,HR Analyst,G4,8033.57,EMP0001,11.7
+EMP0722,Wong Beng Huat,Sales,Sales Manager,G3,5880.93,EMP0004,3.4
+EMP0723,Ainul Mardhiah,Marketing,Marketing Analyst,G3,6479.16,EMP0004,14.3
+EMP0724,Lim Siew Yin,People & Culture,HR Analyst,G4,9081.39,EMP0002,4.9
+EMP0725,Ong Hui Shan,Technology,Tech Lead,G5,11059.38,EMP0009,8.1
+EMP0726,Vinod Kumar,Operations,Operations Manager,G3,6390.14,EMP0001,6.0
+EMP0727,Loh Wei Ming,People & Culture,HR Analyst,G3,5568.03,EMP0010,4.4
+EMP0728,Abdul Mardhiah,Finance,Senior Financial Analyst,G5,11356.55,EMP0006,13.0
+EMP0729,Zulkifli Nadia,Marketing,Senior Marketing Analyst,G3,6959.59,EMP0009,14.7
+EMP0730,Ong Jia Wen,Sales,Sales Manager,G5,10440.1,EMP0004,7.8
+EMP0731,Goh Pei Sze,Marketing,Marketing Analyst,G3,5494.78,EMP0009,4.9
+EMP0732,Azman Rahman,Technology,Software Engineer,G4,9052.93,EMP0006,9.6
+EMP0733,Lee Chee Keong,Finance,Finance Manager,G4,9636.03,EMP0001,14.2
+EMP0734,Shanthi Subramaniam,People & Culture,Senior HR Analyst,G5,10686.3,EMP0007,8.1
+EMP0735,Koh Li Ping,Marketing,Marketing Manager,G3,5834.67,EMP0010,2.7
+EMP0736,Ganesh Nair,People & Culture,Senior HR Analyst,G5,10658.86,EMP0003,8.9
+EMP0737,Koh Beng Huat,Technology,Senior Engineer,G5,13525.68,EMP0009,13.7
+EMP0738,Meena Devi,Technology,Tech Lead,G5,14585.56,EMP0006,1.5
+EMP0739,Goh Boon Keat,Technology,Senior Engineer,G3,6454.16,EMP0006,13.3
+EMP0740,Nurul Hafiz,Sales,Sales Manager,G5,14666.25,EMP0005,2.7
+EMP0741,Rozita Rahayu,Technology,Software Engineer,G5,13084.73,EMP0010,8.7
+EMP0742,Deepa Sundaram,Technology,Tech Lead,G3,5718.52,EMP0008,2.4
+EMP0743,Siti Rahayu,Marketing,Senior Marketing Analyst,G3,6704.26,EMP0008,7.4
+EMP0744,Kavitha Babu,Finance,Senior Financial Analyst,G3,6850.87,EMP0007,3.7
+EMP0745,Chan Siew Yin,Technology,Software Engineer,G3,6854.21,EMP0008,13.1
+EMP0746,Chan Siew Yin,Sales,Sales Executive,G4,8214.6,EMP0001,9.3
+EMP0747,Ganesh Kumar,Sales,Sales Manager,G5,12859.67,EMP0009,8.1
+EMP0748,Azman Ibrahim,Operations,Operations Analyst,G4,8370.7,EMP0001,13.2
+EMP0749,Siti Rahman,Sales,Sales Manager,G3,6115.4,EMP0009,11.6
+EMP0750,Ng Li Ping,Sales,Senior Sales Executive,G4,9321.03,EMP0005,7.2
+EMP0751,Tan Pei Sze,Finance,Finance Manager,G5,14518.38,EMP0008,12.5
+EMP0752,Chong Hui Shan,Operations,Operations Analyst,G3,6557.46,EMP0009,2.5
+EMP0753,Abdul Nadia,Finance,Financial Analyst,G4,8770.95,EMP0004,13.3
+EMP0754,Deepa Prasad,Marketing,Marketing Manager,G5,13982.43,EMP0002,1.8
+EMP0755,Mohd Ibrahim,People & Culture,HR Analyst,G5,13536.4,EMP0009,9.4
+EMP0756,Mohammad Mardhiah,Sales,Sales Executive,G3,6824.51,EMP0010,13.1
+EMP0757,Ng Weng Fatt,Technology,Software Engineer,G5,10256.55,EMP0005,5.0
+EMP0758,Lim Hui Shan,Technology,Software Engineer,G3,6920.87,EMP0001,9.5
+EMP0759,Siti Hashim,Sales,Senior Sales Executive,G5,14037.27,EMP0010,13.3
+EMP0760,Siti Ismail,Marketing,Senior Marketing Analyst,G4,8230.45,EMP0002,9.2
+EMP0761,Ahmad Anwar,Operations,Senior Analyst,G5,13143.18,EMP0004,1.2
+EMP0762,Chong Jia Wen,People & Culture,HR Analyst,G3,6707.66,EMP0010,12.7
+EMP0763,Cheah Weng Fatt,Finance,Financial Analyst,G3,5833.91,EMP0003,2.8
+EMP0764,Chan Li Ping,Marketing,Marketing Manager,G5,12861.41,EMP0009,3.1
+EMP0765,Foo Mei Ling,People & Culture,HR Analyst,G3,6537.02,EMP0006,5.8
+EMP0766,Chong Teck Soon,Sales,Sales Manager,G3,5585.67,EMP0003,2.3
+EMP0767,Meena Prasad,Sales,Sales Manager,G3,6391.66,EMP0010,1.3
+EMP0768,Mohan Selvam,Operations,Operations Analyst,G4,9172.22,EMP0010,14.0
+EMP0769,Rozita Hashim,Operations,Senior Analyst,G4,8576.17,EMP0010,5.6
+EMP0770,Kavitha Sundaram,Sales,Sales Manager,G5,13159.29,EMP0008,12.2
+EMP0771,Norhaslinda Mardhiah,People & Culture,HR Analyst,G3,5236.41,EMP0008,9.6
+EMP0772,Kavitha Kumar,Technology,Tech Lead,G4,8242.12,EMP0006,5.6
+EMP0773,Vinod Krishnan,Marketing,Marketing Analyst,G5,11408.13,EMP0002,5.0
+EMP0774,Rajesh Subramaniam,Finance,Financial Analyst,G5,11666.41,EMP0007,11.0
+EMP0775,Khairul Hafiz,Technology,Software Engineer,G4,9501.48,EMP0008,13.8
+EMP0776,Teh Sheau Tyng,Sales,Sales Executive,G5,12303.09,EMP0009,13.5
+EMP0777,Anitha Rajan,Sales,Sales Manager,G3,6670.21,EMP0005,8.7
+EMP0778,Tan Chee Keong,Operations,Operations Analyst,G3,6154.8,EMP0006,12.1
+EMP0779,Shanthi Selvam,People & Culture,HR Analyst,G4,9950.86,EMP0009,12.7
+EMP0780,Chan Wei Ming,Technology,Tech Lead,G3,6729.19,EMP0005,10.7
+EMP0781,Lee Teck Soon,People & Culture,Senior HR Analyst,G3,5994.11,EMP0004,5.9
+EMP0782,Nur Ibrahim,People & Culture,HR Analyst,G3,5748.43,EMP0001,11.8
+EMP0783,Lavanya Rajan,Finance,Senior Financial Analyst,G5,10770.39,EMP0006,13.9
+EMP0784,Arun Pillai,People & Culture,Senior HR Analyst,G3,6538.96,EMP0002,12.4
+EMP0785,Koh Wei Ming,Technology,Tech Lead,G3,5918.74,EMP0009,2.2
+EMP0786,Meena Das,Marketing,Marketing Manager,G3,5666.58,EMP0001,2.0
+EMP0787,Abdul Rahman,Finance,Finance Manager,G4,8916.55,EMP0004,5.2
+EMP0788,Tan Wei Ming,Operations,Senior Analyst,G4,9013.37,EMP0005,2.7
+EMP0789,Ng Chee Keong,Operations,Operations Manager,G5,10511.88,EMP0009,5.6
+EMP0790,Ong Hui Shan,Marketing,Senior Marketing Analyst,G5,11224.13,EMP0002,5.0
+EMP0791,Nurul Rizal,Finance,Financial Analyst,G3,5941.47,EMP0001,2.0
+EMP0792,Meena Murugesh,Sales,Sales Executive,G5,12980.61,EMP0010,9.6
+EMP0793,Ganesh Rajan,Operations,Senior Analyst,G4,7997.0,EMP0004,10.8
+EMP0794,Loh Weng Fatt,Finance,Senior Financial Analyst,G5,10658.98,EMP0008,1.9
+EMP0795,Mohan Thiagarajan,Marketing,Senior Marketing Analyst,G4,7695.08,EMP0004,2.6
+EMP0796,Yap Hui Shan,People & Culture,Senior HR Analyst,G3,6399.23,EMP0006,11.9
+EMP0797,Abdul Nizam,Finance,Financial Analyst,G4,7338.66,EMP0008,7.2
+EMP0798,Ganesh Devi,People & Culture,HR Manager,G5,10636.97,EMP0002,6.4
+EMP0799,Cheah Kah Wai,People & Culture,HR Manager,G5,10354.62,EMP0005,8.2
+EMP0800,Lee Sheau Tyng,Technology,Tech Lead,G3,6095.9,EMP0008,6.1
+EMP0801,Ong Pei Sze,Marketing,Marketing Manager,G4,9352.94,EMP0007,8.7
+EMP0802,Rozita Hashim,Technology,Software Engineer,G5,13348.03,EMP0010,12.6
+EMP0803,Tan Li Ping,Sales,Senior Sales Executive,G5,10488.27,EMP0008,3.1
+EMP0804,Arun Kumar,Finance,Finance Manager,G5,13856.72,EMP0007,5.2
+EMP0805,Suresh Murugesh,Finance,Financial Analyst,G3,6774.52,EMP0001,11.5
+EMP0806,Kumar Krishnan,Operations,Senior Analyst,G4,8846.72,EMP0008,3.3
+EMP0807,Tan Li Ping,People & Culture,HR Manager,G5,11522.75,EMP0007,10.9
+EMP0808,Farah Ismail,Finance,Finance Manager,G5,12020.99,EMP0003,12.9
+EMP0809,Foo Wei Ming,Operations,Operations Analyst,G3,6406.71,EMP0006,2.1
+EMP0810,Goh Kah Wai,Technology,Senior Engineer,G5,12950.82,EMP0006,10.8
+EMP0811,Foo Jia Wen,Operations,Operations Analyst,G5,10867.05,EMP0003,3.2
+EMP0812,Khairul Farid,People & Culture,Senior HR Analyst,G3,5576.94,EMP0003,2.4
+EMP0813,Ganesh Selvam,Technology,Tech Lead,G4,8973.78,EMP0003,1.7
+EMP0814,Ramesh Rajan,Sales,Sales Manager,G5,14651.56,EMP0010,3.1
+EMP0815,Deepa Subramaniam,Sales,Senior Sales Executive,G4,7677.22,EMP0007,9.3
+EMP0816,Anitha Kumar,Marketing,Marketing Analyst,G5,12508.64,EMP0007,13.9
+EMP0817,Priya Pillai,Finance,Finance Manager,G4,9114.65,EMP0002,8.9
+EMP0818,Azman Ismail,Marketing,Marketing Manager,G5,14917.9,EMP0005,7.2
+EMP0819,Ganesh Gopal,Operations,Operations Analyst,G3,5944.9,EMP0002,10.4
+EMP0820,Yap Teck Soon,People & Culture,HR Manager,G3,6807.17,EMP0009,11.8
+EMP0821,Ng Chee Keong,Sales,Sales Manager,G5,11657.57,EMP0006,14.4
+EMP0822,Deepa Gopal,Finance,Finance Manager,G5,13747.13,EMP0010,4.3
+EMP0823,Rajesh Das,Technology,Tech Lead,G3,6312.64,EMP0005,12.2
+EMP0824,Mohan Das,Sales,Sales Executive,G3,6011.19,EMP0005,4.2
+EMP0825,Suresh Prasad,People & Culture,HR Analyst,G5,10557.75,EMP0003,13.7
+EMP0826,Lavanya Kumar,Sales,Senior Sales Executive,G3,5522.51,EMP0004,7.5
+EMP0827,Teh Kah Wai,People & Culture,HR Analyst,G3,6191.09,EMP0003,12.6
+EMP0828,Lavanya Krishnan,Technology,Tech Lead,G4,9178.0,EMP0003,3.6
+EMP0829,Goh Hui Shan,Finance,Finance Manager,G4,9266.45,EMP0002,1.3
+EMP0830,Meena Selvam,People & Culture,Senior HR Analyst,G5,14741.26,EMP0009,3.9
+EMP0831,Goh Weng Fatt,Sales,Senior Sales Executive,G3,6060.88,EMP0007,0.7
+EMP0832,Anitha Subramaniam,People & Culture,HR Manager,G5,14779.35,EMP0002,13.8
+EMP0833,Abdul Anwar,Sales,Sales Manager,G5,14291.78,EMP0006,4.4
+EMP0834,Ganesh Nair,Operations,Senior Analyst,G4,9319.45,EMP0004,11.1
+EMP0835,Khairul Farid,Operations,Senior Analyst,G5,13451.39,EMP0003,5.0
+EMP0836,Lee Pei Sze,Finance,Financial Analyst,G4,7293.1,EMP0002,10.4
+EMP0837,Arun Thiagarajan,People & Culture,Senior HR Analyst,G3,5068.08,EMP0010,1.8
+EMP0838,Suresh Selvam,Technology,Tech Lead,G5,10608.95,EMP0002,1.8
+EMP0839,Suresh Das,Marketing,Marketing Manager,G5,14016.0,EMP0003,13.5
+EMP0840,Teh Kah Wai,People & Culture,Senior HR Analyst,G5,14680.91,EMP0008,13.9
+EMP0841,Mohd Rizal,Marketing,Marketing Manager,G4,7772.01,EMP0002,4.5
+EMP0842,Nur Ismail,People & Culture,HR Analyst,G4,9866.82,EMP0005,3.1
+EMP0843,Ganesh Selvam,Technology,Tech Lead,G4,7535.33,EMP0008,2.1
+EMP0844,Ahmad Ain,Technology,Tech Lead,G5,10531.25,EMP0008,10.9
+EMP0845,Wong Weng Fatt,Finance,Finance Manager,G5,11252.98,EMP0008,0.8
+EMP0846,Koh Kah Wai,Marketing,Marketing Analyst,G3,6329.21,EMP0005,2.7
+EMP0847,Foo Pei Sze,Operations,Operations Analyst,G5,13538.03,EMP0008,7.4
+EMP0848,Kumar Krishnan,Finance,Finance Manager,G3,5006.61,EMP0008,2.3
+EMP0849,Tan Sheau Tyng,People & Culture,HR Manager,G4,8201.84,EMP0002,5.8
+EMP0850,Loh Sock Huang,Sales,Senior Sales Executive,G5,11015.6,EMP0009,1.1
+EMP0851,Deepa Sundaram,People & Culture,HR Manager,G4,9689.38,EMP0006,7.6
+EMP0852,Tan Beng Huat,Technology,Software Engineer,G3,5386.19,EMP0010,4.0
+EMP0853,Ahmad Nadia,Operations,Operations Manager,G4,8499.05,EMP0008,14.5
+EMP0854,Arun Rajan,Finance,Senior Financial Analyst,G5,10214.07,EMP0002,3.6
+EMP0855,Ahmad Yusof,Sales,Sales Manager,G5,10744.77,EMP0010,3.9
+EMP0856,Arun Pillai,Technology,Senior Engineer,G5,10095.32,EMP0010,1.2
+EMP0857,Nur Hashim,Finance,Financial Analyst,G5,10249.79,EMP0005,12.4
+EMP0858,Ganesh Gopal,Technology,Tech Lead,G3,6635.6,EMP0002,2.2
+EMP0859,Shanthi Rajan,Technology,Software Engineer,G3,5852.42,EMP0007,5.2
+EMP0860,Nurul Rahman,Technology,Senior Engineer,G3,6528.46,EMP0010,3.0
+EMP0861,Zulkifli Hashim,Technology,Senior Engineer,G3,6392.59,EMP0009,2.9
+EMP0862,Ahmad Ismail,Finance,Financial Analyst,G3,6582.1,EMP0010,6.0
+EMP0863,Kumar Das,Sales,Sales Executive,G3,5014.45,EMP0002,10.7
+EMP0864,Ong Hui Shan,Sales,Sales Manager,G4,9077.07,EMP0004,2.6
+EMP0865,Deepa Gopal,Sales,Sales Executive,G3,6221.08,EMP0001,9.1
+EMP0866,Nurul Ibrahim,Finance,Finance Manager,G4,8043.56,EMP0001,8.6
+EMP0867,Teh Weng Fatt,Finance,Finance Manager,G4,9588.19,EMP0009,7.9
+EMP0868,Lavanya Thiagarajan,Marketing,Marketing Analyst,G4,7159.21,EMP0002,12.1
+EMP0869,Ng Sock Huang,Sales,Senior Sales Executive,G3,5319.52,EMP0001,1.3
+EMP0870,Rajesh Thiagarajan,Sales,Senior Sales Executive,G4,8850.46,EMP0008,1.1
+EMP0871,Zulkifli Rahayu,Operations,Operations Analyst,G3,6570.98,EMP0008,8.0
+EMP0872,Kumar Krishnan,Marketing,Senior Marketing Analyst,G5,12898.81,EMP0007,3.4
+EMP0873,Mohd Ismail,Technology,Software Engineer,G4,7683.35,EMP0004,11.2
+EMP0874,Siti Ismail,Technology,Software Engineer,G4,8755.28,EMP0001,13.4
+EMP0875,Khairul Nadia,Operations,Senior Analyst,G3,5774.66,EMP0003,7.1
+EMP0876,Nurul Mardhiah,People & Culture,HR Analyst,G4,7381.64,EMP0010,1.4
+EMP0877,Cheah Chee Keong,Sales,Senior Sales Executive,G4,7513.6,EMP0006,3.7
+EMP0878,Mohd Mardhiah,Marketing,Marketing Manager,G3,6156.24,EMP0009,12.9
+EMP0879,Ramesh Sundaram,Operations,Senior Analyst,G3,6183.16,EMP0008,4.5
+EMP0880,Suresh Thiagarajan,Technology,Software Engineer,G4,8302.75,EMP0004,13.4
+EMP0881,Ganesh Rajan,Operations,Operations Analyst,G4,9940.55,EMP0001,14.9
+EMP0882,Nurul Ibrahim,Finance,Senior Financial Analyst,G5,11971.6,EMP0002,7.1
+EMP0883,Lee Weng Fatt,Finance,Finance Manager,G5,12033.09,EMP0004,2.4
+EMP0884,Meena Gopal,Finance,Financial Analyst,G4,9007.11,EMP0003,10.7
+EMP0885,Loh Hui Shan,Finance,Senior Financial Analyst,G4,9315.51,EMP0007,3.2
+EMP0886,Anitha Rajan,Marketing,Marketing Manager,G3,6720.77,EMP0002,6.1
+EMP0887,Shahrul Anwar,Finance,Senior Financial Analyst,G4,9258.66,EMP0010,8.4
+EMP0888,Anitha Thiagarajan,Finance,Finance Manager,G4,9207.28,EMP0001,8.0
+EMP0889,Wong Weng Fatt,Finance,Financial Analyst,G4,8096.77,EMP0010,1.1
+EMP0890,Lee Teck Soon,Operations,Operations Manager,G3,6121.52,EMP0004,2.5
+EMP0891,Kavitha Babu,Finance,Finance Manager,G4,9212.14,EMP0010,13.1
+EMP0892,Ng Wei Ming,Marketing,Marketing Analyst,G4,8058.14,EMP0005,7.8
+EMP0893,Nur Yusof,Finance,Senior Financial Analyst,G4,8357.23,EMP0009,8.1
+EMP0894,Meena Babu,Operations,Operations Manager,G5,14497.26,EMP0008,9.5
+EMP0895,Tan Mei Ling,Finance,Financial Analyst,G4,7261.93,EMP0007,13.5
+EMP0896,Azman Anwar,Technology,Senior Engineer,G3,6394.16,EMP0008,2.7
+EMP0897,Chong Kah Wai,Finance,Senior Financial Analyst,G4,9908.72,EMP0009,14.0
+EMP0898,Ainul Ibrahim,Sales,Sales Manager,G5,10107.41,EMP0004,1.4
+EMP0899,Meena Rajan,Marketing,Senior Marketing Analyst,G4,8736.11,EMP0006,7.5
+EMP0900,Wong Beng Huat,Operations,Senior Analyst,G4,7912.25,EMP0003,13.5
+EMP0901,Mohammad Nadia,People & Culture,HR Analyst,G4,8115.71,EMP0005,11.7
+EMP0902,Wong Chee Keong,People & Culture,Senior HR Analyst,G3,6237.26,EMP0003,10.8
+EMP0903,Farah Hashim,Marketing,Marketing Manager,G5,13972.29,EMP0003,3.9
+EMP0904,Khairul Nadia,Technology,Senior Engineer,G4,8109.02,EMP0004,8.7
+EMP0905,Zulkifli Farid,People & Culture,HR Analyst,G4,8345.29,EMP0003,8.2
+EMP0906,Vinod Rajan,Sales,Senior Sales Executive,G3,6895.58,EMP0006,2.8
+EMP0907,Arun Pillai,People & Culture,HR Manager,G5,11477.78,EMP0005,14.6
+EMP0908,Mohammad Anwar,Operations,Operations Manager,G4,8016.05,EMP0002,11.1
+EMP0909,Chong Mei Ling,Operations,Operations Analyst,G4,7074.39,EMP0010,12.7
+EMP0910,Lee Wei Ming,People & Culture,HR Analyst,G5,13206.56,EMP0010,8.1
+EMP0911,Lee Hui Shan,Finance,Finance Manager,G4,9031.19,EMP0002,14.6
+EMP0912,Goh Chee Keong,People & Culture,HR Manager,G5,12557.78,EMP0001,13.7
+EMP0913,Ng Hui Shan,Marketing,Senior Marketing Analyst,G4,8158.34,EMP0001,4.6
+EMP0914,Teh Hui Shan,Operations,Operations Analyst,G3,6455.71,EMP0008,11.3
+EMP0915,Wong Sheau Tyng,People & Culture,HR Analyst,G5,14851.8,EMP0007,11.1
+EMP0916,Anitha Devi,Operations,Operations Manager,G3,5287.28,EMP0005,7.4
+EMP0917,Deepa Sundaram,Operations,Senior Analyst,G3,5013.24,EMP0005,6.5
+EMP0918,Lim Sheau Tyng,Operations,Operations Analyst,G3,5372.01,EMP0007,4.7
+EMP0919,Mohammad Rahman,People & Culture,HR Manager,G4,8482.3,EMP0008,3.8
+EMP0920,Koh Pei Sze,People & Culture,HR Manager,G5,12362.71,EMP0005,6.5
+EMP0921,Rozita Yusof,Marketing,Marketing Analyst,G3,5238.71,EMP0005,7.6
+EMP0922,Chan Sheau Tyng,People & Culture,HR Manager,G4,8696.72,EMP0005,9.6
+EMP0923,Rozita Farid,Finance,Senior Financial Analyst,G5,13664.79,EMP0001,12.8
+EMP0924,Abdul Nadia,Technology,Senior Engineer,G4,9634.95,EMP0003,5.7
+EMP0925,Azman Rahayu,Sales,Sales Manager,G4,7146.14,EMP0005,8.2
+EMP0926,Foo Sheau Tyng,Marketing,Marketing Analyst,G3,6197.52,EMP0003,8.4
+EMP0927,Anitha Subramaniam,Marketing,Senior Marketing Analyst,G4,9056.33,EMP0006,1.9
+EMP0928,Chong Jia Wen,Technology,Software Engineer,G3,6036.34,EMP0006,11.8
+EMP0929,Shanthi Sundaram,Technology,Software Engineer,G3,5309.11,EMP0004,12.6
+EMP0930,Nurul Mardhiah,Operations,Operations Manager,G5,12755.56,EMP0002,6.6
+EMP0931,Koh Li Ping,Technology,Software Engineer,G4,8044.63,EMP0006,2.5
+EMP0932,Siti Hafiz,Operations,Senior Analyst,G3,6419.79,EMP0001,11.3
+EMP0933,Mohd Yusof,Marketing,Marketing Analyst,G5,11132.87,EMP0003,3.5
+EMP0934,Ahmad Nizam,Finance,Financial Analyst,G3,6549.38,EMP0007,1.1
+EMP0935,Nurul Rahman,Marketing,Marketing Manager,G5,10296.33,EMP0002,13.7
+EMP0936,Mohammad Anwar,Marketing,Marketing Analyst,G3,6564.74,EMP0010,3.5
+EMP0937,Chong Chee Keong,People & Culture,HR Analyst,G3,5291.11,EMP0005,14.3
+EMP0938,Ganesh Kumar,Operations,Operations Manager,G5,11209.11,EMP0010,1.5
+EMP0939,Rajesh Sundaram,Operations,Operations Analyst,G5,10957.74,EMP0005,3.0
+EMP0940,Suresh Murugesh,Finance,Financial Analyst,G5,14256.48,EMP0008,5.8
+EMP0941,Kavitha Selvam,Marketing,Marketing Analyst,G3,6669.48,EMP0007,6.6
+EMP0942,Chan Boon Keat,Finance,Senior Financial Analyst,G3,5931.8,EMP0009,2.5
+EMP0943,Yap Li Ping,Operations,Operations Manager,G3,5164.5,EMP0008,2.2
+EMP0944,Ng Sheau Tyng,Marketing,Senior Marketing Analyst,G5,14880.9,EMP0008,3.8
+EMP0945,Wong Wei Ming,Sales,Sales Executive,G3,6789.51,EMP0008,14.1
+EMP0946,Priya Devi,Marketing,Senior Marketing Analyst,G5,10525.86,EMP0008,8.1
+EMP0947,Nurul Nadia,Technology,Senior Engineer,G4,9085.11,EMP0002,11.3
+EMP0948,Chan Hui Shan,Technology,Senior Engineer,G3,6189.92,EMP0007,2.3
+EMP0949,Shanthi Selvam,People & Culture,HR Manager,G5,12968.25,EMP0007,5.7
+EMP0950,Yap Hui Shan,Sales,Sales Manager,G4,7442.12,EMP0008,2.1
+EMP0951,Loh Wei Ming,Technology,Tech Lead,G3,5059.45,EMP0001,12.5
+EMP0952,Priya Babu,Technology,Senior Engineer,G5,13396.02,EMP0003,4.9
+EMP0953,Deepa Murugesh,Finance,Finance Manager,G5,13837.86,EMP0008,3.4
+EMP0954,Mohd Ismail,Operations,Senior Analyst,G5,11718.08,EMP0009,8.4
+EMP0955,Ahmad Hafiz,Finance,Senior Financial Analyst,G4,7943.68,EMP0007,6.9
+EMP0956,Abdul Yusof,Operations,Operations Manager,G4,9654.1,EMP0003,7.6
+EMP0957,Vinod Gopal,Sales,Senior Sales Executive,G3,6137.71,EMP0008,10.1
+EMP0958,Yap Li Ping,Sales,Senior Sales Executive,G5,14271.76,EMP0009,1.3
+EMP0959,Rozita Farid,Sales,Sales Manager,G5,11763.82,EMP0005,5.1
+EMP0960,Anitha Selvam,Technology,Senior Engineer,G4,9428.66,EMP0010,0.9
+EMP0961,Kavitha Nair,Finance,Senior Financial Analyst,G4,9975.84,EMP0007,5.6
+EMP0962,Farah Hafiz,Technology,Tech Lead,G4,8777.6,EMP0002,13.1
+EMP0963,Ng Wei Ming,Finance,Finance Manager,G4,7112.13,EMP0007,8.7
+EMP0964,Chong Li Ping,Marketing,Senior Marketing Analyst,G5,10111.18,EMP0006,6.0
+EMP0965,Ganesh Babu,Finance,Senior Financial Analyst,G3,6381.73,EMP0004,5.4
+EMP0966,Nur Anwar,Marketing,Senior Marketing Analyst,G3,6229.66,EMP0006,14.6
+EMP0967,Ramesh Babu,Finance,Finance Manager,G3,5574.71,EMP0001,4.8
+EMP0968,Ng Mei Ling,Technology,Tech Lead,G5,14789.71,EMP0010,1.9
+EMP0969,Lavanya Das,Operations,Operations Manager,G4,8281.32,EMP0006,12.0
+EMP0970,Ng Li Ping,Operations,Senior Analyst,G4,8990.37,EMP0006,3.4
+EMP0971,Meena Rajan,Operations,Senior Analyst,G5,13817.21,EMP0003,13.3
+EMP0972,Vinod Babu,Technology,Tech Lead,G4,7638.86,EMP0008,4.4
+EMP0973,Yap Chee Keong,Operations,Senior Analyst,G5,13633.08,EMP0001,8.1
+EMP0974,Chong Sheau Tyng,Technology,Software Engineer,G5,13426.53,EMP0005,12.7
+EMP0975,Suresh Das,Finance,Finance Manager,G3,6691.93,EMP0005,12.4
+EMP0976,Siti Nizam,Marketing,Marketing Manager,G3,5811.73,EMP0002,2.7
+EMP0977,Siti Hafiz,People & Culture,Senior HR Analyst,G4,8679.48,EMP0007,6.6
+EMP0978,Khairul Mardhiah,People & Culture,HR Analyst,G3,5516.79,EMP0005,10.1
+EMP0979,Farah Hashim,Finance,Finance Manager,G4,9346.7,EMP0001,13.0
+EMP0980,Lavanya Pillai,People & Culture,HR Analyst,G4,9690.32,EMP0002,6.3
+EMP0981,Ganesh Thiagarajan,Technology,Software Engineer,G5,13672.4,EMP0002,8.1
+EMP0982,Chong Sheau Tyng,Operations,Senior Analyst,G4,9653.69,EMP0004,9.2
+EMP0983,Mohammad Ain,Operations,Operations Manager,G4,9417.52,EMP0004,14.1
+EMP0984,Nur Ibrahim,Technology,Software Engineer,G4,8318.43,EMP0005,13.0
+EMP0985,Abdul Ismail,People & Culture,HR Manager,G3,5632.98,EMP0007,7.4
+EMP0986,Rajesh Subramaniam,Technology,Senior Engineer,G4,9147.01,EMP0005,0.8
+EMP0987,Ng Weng Fatt,Marketing,Marketing Manager,G3,6381.36,EMP0004,4.2
+EMP0988,Lim Jia Wen,Marketing,Senior Marketing Analyst,G5,10610.27,EMP0004,12.9
+EMP0989,Zulkifli Hidayah,Sales,Senior Sales Executive,G4,7270.75,EMP0004,4.8
+EMP0990,Ainul Nizam,Marketing,Senior Marketing Analyst,G5,12031.44,EMP0001,4.5
+EMP0991,Ainul Hafiz,Sales,Senior Sales Executive,G5,12064.81,EMP0006,10.9
+EMP0992,Meena Krishnan,Marketing,Senior Marketing Analyst,G5,10331.84,EMP0007,9.2
+EMP0993,Suresh Kumar,Sales,Sales Manager,G3,6523.95,EMP0003,9.6
+EMP0994,Siti Ibrahim,Sales,Sales Executive,G5,11527.74,EMP0010,1.7
+EMP0995,Yap Hui Shan,Marketing,Marketing Manager,G3,6693.92,EMP0007,12.0
+EMP0996,Lee Mei Ling,Marketing,Marketing Analyst,G4,7520.44,EMP0010,12.5
+EMP0997,Kavitha Kumar,Sales,Senior Sales Executive,G3,5786.99,EMP0007,14.2
+EMP0998,Lee Boon Keat,Finance,Finance Manager,G5,13060.02,EMP0004,13.6
+EMP0999,Nurul Nadia,Marketing,Marketing Analyst,G3,5802.07,EMP0007,9.2
+EMP1000,Foo Weng Fatt,Technology,Tech Lead,G3,5028.23,EMP0009,6.8
