@@ -15,6 +15,7 @@ from components.calibration import render_calibration
 from components.hipo import render_hipo
 from components.succession import render_succession
 from components.board import render_board
+from PIL import Image
 
 # Load environment variables from .env file
 load_dotenv()
@@ -24,11 +25,13 @@ DEMO_PASSWORD = os.getenv("DEMO_PASSWORD")
 
 # ── PAGE CONFIGURATION ────────────────────────────────────
 # Must be the first Streamlit command in the app
+favicon = Image.open("assets/mitma_favicon.png")
+
 st.set_page_config(
-    page_title="TalentLens | Mitma Consulting",
-    page_icon="assets/mitma_favicon.png",
+    page_title="TalentLens - Demo | Mitma Consulting",
+    page_icon=favicon,
     layout="wide",
-    initial_sidebar_state="collapsed"
+    initial_sidebar_state="expanded"
 )
 
 # ── GLOBAL STYLES & BRANDING ──────────────────────────────
